@@ -37,11 +37,11 @@ The utPLSQL V3 project has taken a "clean sheet" approach.  While the complexity
 * PL/SQL driven testing.
 * Unit testing non-package objects like table triggers and type bodies
 
-# Features Being Removed
+# Features Removed from Core that were included in utPLSQL V2
 
-* **utPLSQL V2 Functionality** - Move V2 functionality into an add-on.
-* **Required “prefixes” on names** - Prefixes can optionally be defined.  Prefixes will limit test cases to those with the prefix.
-* **Required setup and teardown procedures** - Setup and teardown procedures can be used if prefixes are defined.  The "per method setup" parameter is also available to control startup and teardown timing.
+* **utPLSQL V2 API and Functionality** - Move V2 API and functionality into an add-on.
+* **Required “prefixes” on names** - Prefixes will be optional.  If enabled, prefixes can be used to limit test cases.
+* **Required setup and teardown procedures** - Setup and teardown procedures will be optional.  They can be written into the test package or called automatically if prefixes are defined.  The "per method setup" parameter is also available to control startup and teardown timing.
 * **Pre­setup of TestSuite/TestCase configuration** - Pre­setup of TestSuite/TestCase configuration would/could be an option in an add-on.  The core would not have provisions for any kind of presetup.  All core configuration is done in the PL/SQL package that drives each TestSuite, or as a wtplsql.run procedure parameter.
 * **Compatibility with older Oracle database versions** - Current releases of wtPLSQL should support the oldest available database version from Oracle. That would limit current compatibility to Oracle XE 11gR2. 
   * Any testing of features beyond those capabilities would/could be available in "add-ons".
