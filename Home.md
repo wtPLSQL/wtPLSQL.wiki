@@ -12,9 +12,12 @@
 
 Because of his reputation with Oracle's PL/SQL, Steven Feuerstein's utPLSQL has been widely adopted.  However, maintenance of the utPLSQL source code has become a problem with the latest utPLSQL V2 releases.  Inspection of the utPLSQL V2 source code reveals some very complex code pathways.  Much of this results from the layering of the V1 API on top of the V2 implementation.  There is no documentation on how the V1 layering was intended to work.  There is no documentation on the overall design of the V2 implementation.  There is no documentation on how to use the V2 API.  (Kudos to Paul Walker for an amazing job of maintaining the V2 code set.)  As a result, most all unit tests written with utPLSQL V2 use the V1 APIs.
 
-The utPLSQL V3 project has taken a "clean sheet" approach.  While the complexity of the underlying utPLSQL V2 code set is no longer a problem, V3 is incompatable with V1 and V2.  The V3 project intends to resolve this problem at some point.  Before the "clean sheet" approach was adopted, the V3 team reviewed what has become the [utPLSQL_Lite project](https://github.com/DDieterich/utplsql_lite).  During the development of utPSQL_lite, several aspects of PL/SQL unit testing became obvious:
+The utPLSQL V3 project has taken a "clean sheet" approach.  While the complexity of the underlying utPLSQL V2 code set is no longer a problem, V3 is incompatable with V1 and V2.  (The V3 project intends to resolve this problem at some point.)  Additionally, the utPLSQL V3 project has taken a distinct object oriented direction.  This is apropos, given that Steven Feuerstein subtitles utPLSQL as "JUnit for PLSQL".  The V3 project has also adopted other aspects of JUnit testing like annotations.  It is a clever and useful approach.
+
+Before the "clean sheet" approach was adopted, the V3 team reviewed what has become the [utPLSQL_Lite project](https://github.com/DDieterich/utplsql_lite).  During the development of utPSQL_lite, several aspects of PL/SQL unit testing became obvious:
 * Code coverage must be deeply integrated into the design.
 * Unit test result storage is critical for large test suites.
+* PL/SQL is not a good object oriented language.
 
 # Random Thoughts
 
@@ -26,7 +29,7 @@ The utPLSQL V3 project has taken a "clean sheet" approach.  While the complexity
 * Optional APEX Integration
 * [Whitebox](https://en.wikipedia.org/wiki/White-box_testing) vs. [XUnit](https://martinfowler.com/bliki/Xunit.html) vs. [TDD](http://agiledata.org/essays/tdd.html)
 
-# New Features
+# New Features Added to utPLSQL V2 Core
 
 * Split functionality into core and add-ons.
 * Include code coverage in core.
@@ -37,13 +40,11 @@ The utPLSQL V3 project has taken a "clean sheet" approach.  While the complexity
 * PL/SQL driven testing.
 * Unit testing non-package objects like table triggers and type bodies
 
-# Features Removed from Core that were included in utPLSQL V2
+# Features Removed from utPLSQL V2 Core
 
-* **utPLSQL V2 API and Functionality** - Move V2 API and functionality into an add-on.
-* **Required “prefixes” on names** - Prefixes will be optional.  If enabled, prefixes can be used to limit test cases.
-* **Required setup and teardown procedures** - Setup and teardown procedures will be optional.  They can be written into the test package or called automatically if prefixes are defined.  The "per method setup" parameter is also available to control startup and teardown timing.
-* **Pre­setup of TestSuite/TestCase configuration** - Pre­setup of TestSuite/TestCase configuration would/could be an option in an add-on.  The core would not have provisions for any kind of presetup.  All core configuration is done in the PL/SQL package that drives each TestSuite, or as a wtplsql.run procedure parameter.
-* **Compatibility with older Oracle database versions** - Current releases of wtPLSQL should support the oldest available database version from Oracle. That would limit current compatibility to Oracle XE 11gR2. 
-  * Any testing of features beyond those capabilities would/could be available in "add-ons".
-  * Current releases of wtPLSQL should support all editions.. enterprise, standard and XE.
-* **Single step installation** - Replace the very complex installation script with simpler scripts.  Each add-on has it's own installation requiring multiple installation steps. (Simplicity of coding has priority over convenience of installation)
+* **utPLSQL V2 Functionality and APIs** - In utPLSQL V2, an extensive set of additional functionality and APIs were added to the existing V1 functionality and APIs.  These were installed as part of the core.  In wtPLSQL, these V2 functionality and APIs will be part of an add-on.
+* **Required “prefixes” on names** - In utPLSQL V2, prefixes were required to run unit tests.  In wtPLSQL, prefixes will be optional.  If enabled, prefixes can be used to limit which test cases are executed.
+* **Required setup and teardown procedures** - In utPLSQL V2, setup and teardown procedures were required in each test suite.  V2 also has a "per method setup" parameter to control startup and teardown timing/sequencing.  In wtPSQL, setup and teardown will be optional.  Setup and teardown can be written into a test suite package, or called automatically if prefixes are defined.  The "per method setup" parameter remains available to control startup and teardown timing.
+* **Pre­setup of TestSuite/TestCase configuration** - In utPLSQL V2, there is an option to configure test suites and test cases for automated execution.  In wtPLSQL, this configuration will been moved into an add-on.
+* **Compatibility with older Oracle database versions** - In utPLSQL V2, an extensive amount of source code is dedicated to the detection and adaptation of previous releases of Oracle, as far back as Oracle database version 6.  In wtPLSQL, the minimum edition of the oldest available Oracle database version will be required. Currently, Oracle XE 11gR2 is the minimum edition of the oldest available Oracle database version. Any testing of features in Oracle database releases beyond Oracle 11g XE will be included in Oracle edition and database version specific "add-ons".
+* **Single step installation** - In utPLSQL, a very sophisticated set of installation scripts was available.  The source code for these scripts is very complex.  wtPLSQL will use simpler installation scripts.  Each add-on will have it's own installation.  This will require multiple installation steps on the part of the DBA. (Simplicity of coding has priority over convenience of installation)
