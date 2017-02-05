@@ -12,12 +12,28 @@
 
 Because of his reputation with Oracle's PL/SQL, Steven Feuerstein's utPLSQL has been widely adopted.  However, maintenance of the utPLSQL source code has become a problem with the latest utPLSQL V2 releases.  Inspection of the utPLSQL V2 source code reveals some very complex code pathways.  Much of this results from the layering of the V1 API on top of the V2 implementation.  There is no documentation on how the V1 layering was intended to work.  There is no documentation on the overall design of the V2 implementation.  There is no documentation on how to use the V2 API.  (Kudos to Paul Walker for an amazing job of maintaining the V2 code set.)  As a result, most all unit tests written with utPLSQL V2 use the V1 APIs.
 
-The utPLSQL V3 project has taken a "clean sheet" approach.  While the complexity of the underlying utPLSQL V2 code set is no longer a problem, V3 is incompatable with V1 and V2.  (The V3 project intends to resolve this problem at some point.)  Additionally, the utPLSQL V3 project has taken a distinct object oriented direction.  This is apropos, given that Steven Feuerstein subtitles utPLSQL as "JUnit for PLSQL".  The V3 project has also adopted other aspects of JUnit testing like annotations.  It is a clever and useful approach.
+The utPLSQL V3 project has taken a "clean sheet" approach.  While the complexity of the underlying utPLSQL V2 code set is no longer a problem, V3 is incompatable with V1 and V2.  (The V3 project intends to resolve this problem at some point.)  Additionally, the utPLSQL V3 project has taken a distinctly object oriented direction.  This is apropos, given that Steven Feuerstein subtitles utPLSQL as "JUnit for PLSQL".  The V3 project has also adopted other aspects of JUnit testing like annotations.  It is a clever and useful approach and will be very familiar to Java developers.
 
-Before the "clean sheet" approach was adopted, the V3 team reviewed what has become the [utPLSQL_Lite project](https://github.com/DDieterich/utplsql_lite).  During the development of utPSQL_lite, several aspects of PL/SQL unit testing became obvious:
+Before the "clean sheet" approach was adopted, the V3 team reviewed what has become the [utPLSQL_Lite project](https://github.com/DDieterich/utplsql_lite).  The utPSQL_Lite project was not a "clean sheet" approach and did not include any direction toward object oriented.  As described in the project, utPSQL_Lite was an effort to cleanup and simplify utPLSQL.
+
+During the development of utPSQL_lite, several aspects of PL/SQL unit testing became obvious:
 * Code coverage must be deeply integrated into the design.
 * Unit test result storage is critical for large test suites.
 * PL/SQL is not a good object oriented language.
+
+# Dynamic White Box Testing of an Oracle Database Unit
+
+There are many different kinds of [Software Testing](https://en.wikipedia.org/wiki/Software_testing).  This project focuses on dynamic white box testing of a database unit during construction.
+
+* Dynamic - [Testing that takes place when the program itself is run.](https://en.wikipedia.org/wiki/Software_testing#Static_vs._dynamic_testing)
+* White Box - [Tests internal structures or workings of a program](https://en.wikipedia.org/wiki/Software_testing#White-box_testing)
+* Oracle Database Unit - A unit of source code in an Oracle database.
+
+  Each of these kinds of
+
+[XUnit](https://martinfowler.com/bliki/Xunit.html)
+
+[Test Driven Development](http://agiledata.org/essays/tdd.html)
 
 # Random Thoughts
 
@@ -27,7 +43,6 @@ Before the "clean sheet" approach was adopted, the V3 team reviewed what has bec
   * DBMS_OUTPUT
 * Optional Continuous Integration - Hudson/Jenkins
 * Optional APEX Integration
-* [Whitebox](https://en.wikipedia.org/wiki/White-box_testing) vs. [XUnit](https://martinfowler.com/bliki/Xunit.html) vs. [TDD](http://agiledata.org/essays/tdd.html)
 
 # New Features Added to utPLSQL V2 Core
 
