@@ -93,3 +93,12 @@ Compared to the concept of white box testing, unit testing has become a very con
 * **Pre­setup of TestSuite/TestCase configuration** - In utPLSQL V2, there is an option to configure test suites and test cases for automated execution.  In wtPLSQL, this configuration will been moved into an add-on.
 * **Compatibility with older Oracle database versions** - In utPLSQL V2, an extensive amount of source code is dedicated to the detection and adaptation of previous releases of Oracle, as far back as Oracle database version 6.  In wtPLSQL, the minimum edition of the oldest available Oracle database version will be required. Currently, Oracle XE 11gR2 is the minimum edition of the oldest available Oracle database version. Any testing of features in Oracle database releases beyond Oracle 11g XE will be included in Oracle edition and database version specific "add-ons".
 * **Single step installation** - In utPLSQL, a very sophisticated set of installation scripts was available.  The source code for these scripts is very complex.  wtPLSQL will use simpler installation scripts.  Each add-on will have it's own installation.  This will require multiple installation steps on the part of the DBA. (Simplicity of coding has priority over convenience of installation)
+
+# Definitions
+
+* [[Definitions for XUnit|Definitions-for-XUnit]]
+* [[Definitions for Java|Definitions-for-Java]]
+* [[Definitions for JUnit|Definitions-for-JUnit]]
+* [[Definitions for Oracle Database|Definitions-for-Oracle-Database]]
+* [[Definitions for wtPLSQL|Definitions-for-wtPLSQL]]
+* [[Definitions for JUnit for Jenkins|Definitions-for-JUnit-XML-for-Jenkins]]
