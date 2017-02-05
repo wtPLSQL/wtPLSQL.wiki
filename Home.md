@@ -26,7 +26,6 @@
 # Definitions
 
 * [[Definitions for XUnit|Definitions-for-XUnit]]
-* [[Definitions for Java|Definitions-for-Java]]
 * [[Definitions for JUnit|Definitions-for-JUnit]]
 * [[Definitions for Oracle Database|Definitions-for-Oracle-Database]]
 * [[Definitions for wtPLSQL|Definitions-for-wtPLSQL]]
