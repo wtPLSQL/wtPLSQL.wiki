@@ -1,6 +1,6 @@
 # Contents
-1. [History](#History)
-1. [Definitions](#Definitions)
+1. [History](user-content-history)
+1. [Definitions](#definitions)
 1. [Background](#Background)
 1. [Dynamic White Box Testing of Oracle Database Objects](#Dynamic White Box Testing of Oracle Database Objects)
   1. [Dynamic](##Dynamic)
