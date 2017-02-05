@@ -16,6 +16,8 @@ The utPLSQL V3 project has taken a "clean sheet" approach.  While the complexity
 
 Before the "clean sheet" approach was adopted, the V3 team reviewed what is now the [utPLSQL_Lite project](https://github.com/DDieterich/utplsql_lite).  The utPSQL_Lite project was not a "clean sheet" approach and did not include any direction toward object oriented.  As described in the project, utPSQL_Lite was an effort to create a simplified utPLSQL core with the use of add-ons to achieve additional functionality.
 
+
+
 During the development of utPSQL_lite, several aspects of PL/SQL unit testing became obvious:
 * Code coverage must be deeply integrated into the design.
 * Unit test result storage is critical for large test suites.
@@ -23,23 +25,39 @@ During the development of utPSQL_lite, several aspects of PL/SQL unit testing be
 
 Because the wtPLSQL project is focused on are particular kind of testing, it is not distracted by one size fits all.
 
-# Dynamic White Box Testing of an Oracle Database Unit
+# Dynamic White Box Testing of Oracle Database Objects
 
 There are many different kinds of [Software Testing](https://en.wikipedia.org/wiki/Software_testing).  This project focuses on dynamic white box testing of a database unit during construction.
 
-* Dynamic - [Testing that takes place when the program itself is run.](https://en.wikipedia.org/wiki/Software_testing#Static_vs._dynamic_testing)
-* White Box - [Tests internal structures or workings of a program](https://en.wikipedia.org/wiki/Software_testing#White-box_testing)
-* Oracle Database Unit - A unit of source code in an Oracle database.
+## Dynamic
+
+[Testing that takes place when the program itself is run.](https://en.wikipedia.org/wiki/Software_testing#Static_vs._dynamic_testing)
+
+wtPLSQL supports testing of source code during its execution.  It is not a static code analyzer or a guide for review meetings.
+
+## White Box
+
+[Tests internal structures or workings of a program](https://en.wikipedia.org/wiki/Software_testing#White-box_testing)
+
+The [essence of white box testing](https://en.wikipedia.org/wiki/White-box_testing#Overview) is the careful testing of the application at the source code level to prevent any hidden errors later on.  A key measure of completeness for this kind of testing is the [code coverage](https://en.wikipedia.org/wiki/Code_coverage) of the test.  The goal of a complete white box test is 100% code coverage.  This does not guarantee all aspects of the code have been tested, but it does ensure that all pathways have been tested.
+
+## Oracle Database (Schema) Objects
+
+[Some of the objects that schemas can contain are Packages, Procedures, Functions, Triggers, and Views.](https://docs.oracle.com/database/122/CNCPT/tables-and-table-clusters.htm#GUID-7567BE77-AFC0-446C-832A-FCC1337DEED8)
+
+utPLSQL V1 and V2 were targeted for the testing of PL/SQL packages.  However, other database objects need to be tested as well.  PL/SQL procedures and functions that are created outside of packages need to be tested.  Triggers contain PL/SQL and need to be tested.  With the addition on inline functions in SQL, views can contain PL/SQL as well.  [Oracle Type Bodies](https://docs.oracle.com/database/122/ADOBJ/object-methods.htm#ADOBJ00202) also include PL/SQL procedures and functions.  All of these database objects can be tested with wtPSQL.
 
   Each of these kinds of
 
+
+
 # White Box Testing vs. Unit Testing
 
-Compared to the concept of white box testing, unit testing has become a very controversial concept.  The 2 most controversial unit test principles are:
-* Transient - The developer should set up a known good state before the tests, and return to the original state after the tests.
-* Isolation - [A unit test should usually not go outside of its own class boundary](https://en.wikipedia.org/wiki/Unit_testing#Description)
+Compared to the concept of white box testing, unit testing has become a very controversial concept.  Two controversial unit test principles are:
+* Isolated - A unit test should [usually not go outside of its own class boundary](https://en.wikipedia.org/wiki/Unit_testing#Description)
+* Transient - A unit test should set up a known good state before the tests and [return to the original state after the tests](https://en.wikipedia.org/wiki/XUnit#Test_fixtures)
 
- doesn't seem very controversial, 
+
 
 [XUnit](https://martinfowler.com/bliki/Xunit.html)
 
