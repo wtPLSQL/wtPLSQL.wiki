@@ -1,3 +1,18 @@
+# Contents
+1. [History](#History)
+1. [Definitions](#Definitions)
+1. [Background](#Background)
+1. [Dynamic White Box Testing of Oracle Database Objects](#Dynamic White Box Testing of Oracle Database Objects)
+  1. [Dynamic](##Dynamic)
+  1. [White Box](##White Box)
+  1. [Oracle Database Objects](##Oracle Database Objects)
+1. [White Box Testing vs. Unit Testing](#White Box Testing vs. Unit Testing)
+1. [This is not Test Driven Development](#This is not Test Driven Development)
+1. [Random Thoughts](#Random Thoughts)
+1. [New Features Added to utPLSQL V2 Core](#New Features Added to utPLSQL V2 Core)
+1. [Features Removed from utPLSQL V2 Core](#Features Removed from utPLSQL V2 Core)
+
+
 # History
 
 [Steven Feuerstein Designed and Developed utPLSQL (V1)](http://archive.oreilly.com/pub/a/oreilly/oracle/utplsql/)
@@ -8,9 +23,18 @@
 
 [utPLSQL V3 on GitHub](https://github.com/utPLSQL/utPLSQL)
 
+# Definitions
+
+* [[Definitions for XUnit|Definitions-for-XUnit]]
+* [[Definitions for Java|Definitions-for-Java]]
+* [[Definitions for JUnit|Definitions-for-JUnit]]
+* [[Definitions for Oracle Database|Definitions-for-Oracle-Database]]
+* [[Definitions for wtPLSQL|Definitions-for-wtPLSQL]]
+* [[Definitions for JUnit for Jenkins|Definitions-for-JUnit-XML-for-Jenkins]]
+
 # Background
 
-Because of his reputation with Oracle's PL/SQL, Steven Feuerstein's utPLSQL has been widely adopted.  However, maintenance of the utPLSQL source code has become a problem with the latest utPLSQL V2 releases.  Inspection of the utPLSQL V2 source code reveals some very complex code pathways.  Much of this results from the layering of the V1 API on top of the V2 implementation.  There is no documentation on how the V1 layering was intended to work.  There is no documentation on the overall design of the V2 implementation.  There is no documentation on how to use the V2 API.  (Kudos to Paul Walker for an amazing job of maintaining the V2 code set.)  As a result, most all unit tests written with utPLSQL V2 use the V1 APIs.
+Because of his reputation with Oracle's PL/SQL, Steven Feuerstein's utPLSQL has been widely adopted.  However, maintenance of the utPLSQL source code has become a problem with the latest utPLSQL V2 releases.  Inspection of the utPLSQL V2 source code reveals some very complex code pathways.  Much of this results from the layering of the V1 API on top of the V2 implementation.  There is no documentation on how the V1 layering was intended to work.  There is no documentation on the overall design of the V2 implementation.  There is no documentation on how to use the V2 API.  (Kudos to @PaulWalkerUK for an amazing job of maintaining the V2 code set.)  As a result, most all unit tests written with utPLSQL V2 use the V1 APIs.
 
 The utPLSQL V3 project has taken a "clean sheet" approach.  While the complexity of the underlying utPLSQL V2 code set is no longer a problem, V3 is incompatable with V1 and V2.  (The V3 project intends to resolve this problem at some point.)  Additionally, the utPLSQL V3 project has taken a distinctly object oriented direction.  This is apropos, given that Steven Feuerstein subtitles utPLSQL as "JUnit for PLSQL".  The V3 project has also adopted other aspects of JUnit testing like annotations.  It is a clever and useful approach and will be familiar to Java developers.
 
@@ -41,9 +65,9 @@ wtPLSQL supports testing of source code during its execution.  It is not a stati
 
 The [essence of white box testing](https://en.wikipedia.org/wiki/White-box_testing#Overview) is the careful testing of the application at the source code level to prevent any hidden errors later on.  A key measure of completeness for this kind of testing is the [code coverage](https://en.wikipedia.org/wiki/Code_coverage) of the test.  The goal of a complete white box test is 100% code coverage.  This does not guarantee all aspects of the code have been tested, but it does ensure that all pathways have been tested.
 
-## Oracle Database (Schema) Objects
+## Oracle Database Objects
 
-[Some of the objects that schemas can contain are Packages, Procedures, Functions, Triggers, and Views.](https://docs.oracle.com/database/122/CNCPT/tables-and-table-clusters.htm#GUID-7567BE77-AFC0-446C-832A-FCC1337DEED8)
+[Some of the (database) objects that schemas can contain are Packages, Procedures, Functions, Triggers, and Views.](https://docs.oracle.com/database/122/CNCPT/tables-and-table-clusters.htm#GUID-7567BE77-AFC0-446C-832A-FCC1337DEED8)
 
 utPLSQL V1 and V2 were targeted for the testing of PL/SQL packages.  However, other database objects need to be tested as well.  PL/SQL procedures and functions that are created outside of packages need to be tested.  Triggers contain PL/SQL and need to be tested.  With the addition on inline functions in SQL, views can contain PL/SQL as well.  [Oracle Type Bodies](https://docs.oracle.com/database/122/ADOBJ/object-methods.htm#ADOBJ00202) also include PL/SQL procedures and functions.  All of these database objects can be tested with wtPSQL.
 
@@ -93,12 +117,3 @@ Compared to the concept of white box testing, unit testing has become a very con
 * **Pre­setup of TestSuite/TestCase configuration** - In utPLSQL V2, there is an option to configure test suites and test cases for automated execution.  In wtPLSQL, this configuration will been moved into an add-on.
 * **Compatibility with older Oracle database versions** - In utPLSQL V2, an extensive amount of source code is dedicated to the detection and adaptation of previous releases of Oracle, as far back as Oracle database version 6.  In wtPLSQL, the minimum edition of the oldest available Oracle database version will be required. Currently, Oracle XE 11gR2 is the minimum edition of the oldest available Oracle database version. Any testing of features in Oracle database releases beyond Oracle 11g XE will be included in Oracle edition and database version specific "add-ons".
 * **Single step installation** - In utPLSQL, a very sophisticated set of installation scripts was available.  The source code for these scripts is very complex.  wtPLSQL will use simpler installation scripts.  Each add-on will have it's own installation.  This will require multiple installation steps on the part of the DBA. (Simplicity of coding has priority over convenience of installation)
-
-# Definitions
-
-* [[Definitions for XUnit|Definitions-for-XUnit]]
-* [[Definitions for Java|Definitions-for-Java]]
-* [[Definitions for JUnit|Definitions-for-JUnit]]
-* [[Definitions for Oracle Database|Definitions-for-Oracle-Database]]
-* [[Definitions for wtPLSQL|Definitions-for-wtPLSQL]]
-* [[Definitions for JUnit for Jenkins|Definitions-for-JUnit-XML-for-Jenkins]]
