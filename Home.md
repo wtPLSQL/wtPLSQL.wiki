@@ -2,15 +2,15 @@
 1. [History](#history)
 1. [Definitions](#definitions)
 1. [Background](#background)
-1. [Dynamic White Box Testing of Oracle Database Objects](#user-content-dynamic-white-box-testing-of-oracle-database-objects)
+1. [Goals](#goals)
   1. [Dynamic](#dynamic)
   1. [White Box](#white-box)
   1. [Oracle Database Objects](#oracle-database-objects)
-1. [White Box Testing vs. Unit Testing](#White Box Testing vs. Unit Testing)
-1. [This is not Test Driven Development](#This is not Test Driven Development)
-1. [Random Thoughts](#Random Thoughts)
-1. [New Features Added to utPLSQL V2 Core](#New Features Added to utPLSQL V2 Core)
-1. [Features Removed from utPLSQL V2 Core](#Features Removed from utPLSQL V2 Core)
+1. [Unit Testing](#white-box-testing-vs.-unit-testing)
+1. [Test Driven Development](#test-driven-development)
+1. [Random Thoughts](#random-thoughts)
+1. [Features Added to V2](#features-added-to-V2)
+1. [Features Removed from V2](#features-removed-from-v2)
 
 
 # History
@@ -49,7 +49,7 @@ During the development of utPSQL_lite, several aspects of PL/SQL unit testing be
 
 Because the wtPLSQL project is focused on are particular kind of testing, it is not distracted by one size fits all.
 
-# Dynamic White Box Testing of Oracle Database Objects
+# Goals
 
 There are many different kinds of [Software Testing](https://en.wikipedia.org/wiki/Software_testing).  This project focuses on dynamic white box testing of a database unit during construction.
 
@@ -75,7 +75,7 @@ utPLSQL V1 and V2 were targeted for the testing of PL/SQL packages.  However, ot
 
 
 
-# White Box Testing vs. Unit Testing
+# Unit Testing
 
 Compared to the concept of white box testing, unit testing has become a very controversial concept.  Two controversial unit test principles are:
 * Isolated - A unit test should [usually not go outside of its own class boundary](https://en.wikipedia.org/wiki/Unit_testing#Description)
@@ -85,7 +85,7 @@ Compared to the concept of white box testing, unit testing has become a very con
 
 [XUnit](https://martinfowler.com/bliki/Xunit.html)
 
-# This is not Test Driven Development
+# Test Driven Development
 
 [Test Driven Development](http://agiledata.org/essays/tdd.html)
 
@@ -98,7 +98,7 @@ Compared to the concept of white box testing, unit testing has become a very con
 * Optional Continuous Integration - Hudson/Jenkins
 * Optional APEX Integration
 
-# New Features Added to utPLSQL V2 Core
+# Features Added to V2
 
 * Split functionality into core and add-ons.
 * Include code coverage in core.
@@ -109,7 +109,7 @@ Compared to the concept of white box testing, unit testing has become a very con
 * PL/SQL driven testing.
 * Unit testing non-package objects like table triggers and type bodies
 
-# Features Removed from utPLSQL V2 Core
+# Features Removed from V2
 
 * **utPLSQL V2 Functionality and APIs** - In utPLSQL V2, an extensive set of additional functionality and APIs were added to the existing V1 functionality and APIs.  These were installed as part of the core.  In wtPLSQL, these V2 functionality and APIs will be part of an add-on.
 * **Required “prefixes” on names** - In utPLSQL V2, prefixes were required to run unit tests.  In wtPLSQL, prefixes will be optional.  If enabled, prefixes can be used to limit which test cases are executed.
