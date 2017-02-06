@@ -1,6 +1,3 @@
-# Home
-Welcome to the wtPLSQL Wiki home page.
-
 ## Contents
 1. [History](#history)
 1. [Definitions](#definitions)
