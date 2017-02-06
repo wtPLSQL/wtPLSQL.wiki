@@ -7,6 +7,8 @@
   1. [White Box Testing](#white-box-testing)
   1. [Oracle Database Objects](#oracle-database-objects)
 1. [Unit Testing](#unit-testing)
+  1. [Isolation](#isolation)
+  1. [Transience](#transience)
 1. [Test Driven Development](#test-driven-development)
 1. [Random Thoughts](#random-thoughts)
 1. [Features Added](#features-added)
@@ -34,7 +36,7 @@ Because of his reputation with Oracle's PL/SQL, Steven Feuerstein's utPLSQL has 
 
 The utPLSQL V3 project has taken a "clean sheet" approach.  While the complexity of the underlying utPLSQL V2 code set is no longer a problem, V3 is incompatable with V1 and V2.  (The V3 project intends to resolve this problem at some point.)  Additionally, the utPLSQL V3 project has taken a distinctly object oriented direction.  This is apropos, given that Steven Feuerstein subtitles utPLSQL as "JUnit for PLSQL".  The V3 project has also adopted other aspects of JUnit testing like annotations.  It is a clever and useful approach and will be familiar to Java developers.
 
-Before the "clean sheet" approach was adopted, the V3 team reviewed what is now the [utPLSQL_Lite project](https://github.com/DDieterich/utplsql_lite).  The utPSQL_Lite project was not a "clean sheet" approach and did not include any direction toward object oriented.  As described in the project, utPSQL_Lite was an effort to create a simplified utPLSQL core with the use of add-ons to achieve additional functionality.  This project, wtPLSQL, is based on the results of the utPLSQL_Lite project.
+Before the "clean sheet" approach was adopted, the V3 team reviewed what is now the [utPLSQL_Lite project](https://github.com/DDieterich/utplsql_lite).  The utPSQL_Lite project was not a "clean sheet" approach and did not include any direction toward object oriented.  As described in the project, utPSQL_Lite was an effort to create a simplified utPLSQL core with the use of add-ons to achieve additional functionality.  This project, wtPLSQL, is a continuation (fork) of the utPLSQL_Lite project.
 
 ## Goals
 There are many different kinds of [Software Testing](https://en.wikipedia.org/wiki/Software_testing).  This project focuses on the **dynamic**, **white box** testing of **Oracle Database Objects**.
@@ -47,24 +49,33 @@ wtPLSQL supports testing of source code during its execution.  It is not a stati
 ### White Box Testing
 [Tests internal structures or workings of a program](https://en.wikipedia.org/wiki/Software_testing#White-box_testing)
 
-The [essence of white box testing](https://en.wikipedia.org/wiki/White-box_testing#Overview) is the careful testing of the application at the source code level to prevent any hidden errors later on.  A key measure of completeness for this kind of testing is the [code coverage](https://en.wikipedia.org/wiki/Code_coverage) of the test.  The goal of a complete white box test is 100% code coverage.  This does not guarantee all aspects of the code have been tested, but it does ensure that all pathways have been tested.
+The [essence of white box testing](https://en.wikipedia.org/wiki/White-box_testing#Overview) is the careful testing of the application at the source code level to prevent any hidden errors later on.  A key measure of completeness for this kind of testing is the [code coverage](https://en.wikipedia.org/wiki/Code_coverage) of the test.  A complete white box test will achieve 100% code coverage.  This does not guarantee all aspects of the code have been tested, but it does ensure that all pathways have been tested.
 
-* Code coverage must be deeply integrated into the design.
+An important part of establishing code coverage is identifying what code is being tested. In wtPLSQL, DBOUT (DataBase Object Under Test) is the term used to identify the code being tested. Upon identifying the DBOUT, wtPLSQL can gather and report information regarding code coverage.
 
 ### Oracle Database Objects
 [Some of the (database) objects that schemas can contain are Packages, Procedures, Functions, Triggers, and Views.](https://docs.oracle.com/database/122/CNCPT/tables-and-table-clusters.htm#GUID-7567BE77-AFC0-446C-832A-FCC1337DEED8)
 
 utPLSQL V1 and V2 were targeted for the testing of PL/SQL packages.  However, other database objects need to be tested as well.  PL/SQL procedures and functions that are created outside of packages need to be tested.  Triggers contain PL/SQL and need to be tested.  With the addition on inline functions in SQL, views can contain PL/SQL as well.  [Oracle Type Bodies](https://docs.oracle.com/database/122/ADOBJ/object-methods.htm#ADOBJ00202) also include PL/SQL procedures and functions.  All of these database objects can be tested with wtPSQL.
 
-  Each of these kinds of
-
-
+In wtPLSQL, the DBOUT can be any of the following PL/SQL objects:
+* Packages
+* Procedures (standalone)
+* Functions (standalone)
+* Triggers
+* Views (Not yet implemented)
 
 ## Unit Testing
+As mentioned above, white box testing can occur at various levels of development, including unit testing, integration testing, and regression testing.  This project focuses on white box testing instead of unit testing in order to avoid some controversial aspects of unit testing, namely isolation and transience.
 
-Compared to the concept of white box testing, unit testing has become a very controversial concept.  Two controversial unit test principles are:
-* Isolated - A unit test should [usually not go outside of its own class boundary](https://en.wikipedia.org/wiki/Unit_testing#Description)
-* Transient - A unit test should set up a known good state before the tests and [return to the original state after the tests](https://en.wikipedia.org/wiki/XUnit#Test_fixtures)
+### Isolation
+A unit test should [usually not go outside of its own class boundary](https://en.wikipedia.org/wiki/Unit_testing#Description)
+
+In OO (object oriented) programming, object data is transient.  This is due to the nature of object instantiation.  Persistence of object data beyond the instance of an object is banished to non-OO systems.  Since the unit test movement gained its largest following in OO systems, the idea of testing persisted object data is not a high priority.  This has evolved into the idea that testing a database interface should always involve the use of a [fake or mock](https://en.wikipedia.org/wiki/Test-driven_development#Fakes.2C_mocks_and_integration_tests) to **isolate** the unit under test from other influences.  The implementation of transaction intensive systems reveals the complexity of the underlying fake and the difficulty in determining how much functionality to include in the fake, especially when the storage of the data is the main purpose for the system.  By removing the focus on unit level testing, wtPLSQL avoids this controversial aspect by allowing a unit test on a DBOUT to integrate functionality from other system components.
+
+### Transience
+A unit test should set up a known good state before the tests and [return to the original state after the tests](https://en.wikipedia.org/wiki/XUnit#Test_fixtures)
+
 
 * Result storage is critical for large test suites.
 
