@@ -92,11 +92,12 @@ Transactional data (ACID compliance) introduces a complexity to the persistence 
 ### Transience
 A unit test should set up a known good state before the tests and [return to the original state after the tests](https://en.wikipedia.org/wiki/XUnit#Test_fixtures)
 
-There are many arguments to be made regarding the idea of a known good state in a database.  At its simplest level, this could imply a need to leave the data in the database unchanged after a unit test.
+There are many arguments to be made regarding the idea of a known good state in a database.  At its simplest level, this could imply a need to leave the data in the database unchanged after a unit test.  Ummm....
 
 ## Test Driven Development
+With TDD (Test Driven Development), [you write a test before you write just enough production code to fulfill that test](http://agiledata.org/essays/tdd.html)
 
-[Test Driven Development](http://agiledata.org/essays/tdd.html)
+This ain't TDD.  TDD is not interested in code coverage.
 
 ## Random Thoughts
 
