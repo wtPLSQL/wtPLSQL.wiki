@@ -1,4 +1,7 @@
-# Contents
+# Home
+Welcome to the wtPLSQL Wiki home page.
+
+## Contents
 1. [History](#history)
 1. [Definitions](#definitions)
 1. [Background](#background)
@@ -9,45 +12,49 @@
 1. [Unit Testing](#unit-testing)
 1. [Test Driven Development](#test-driven-development)
 1. [Random Thoughts](#random-thoughts)
-1. [Features Added to V2](#features-added-to-V2)
-1. [Features Removed from V2](#features-removed-from-v2)
+1. [Features Added](#features-added)
+1. [Features Removed](#features-removed)
 
-# History
+## History
+Following are some links regarding the history of utPLSQL.
+
 * [Steven Feuerstein Designed and Developed utPLSQL (V1)](http://archive.oreilly.com/pub/a/oreilly/oracle/utplsql/)
 * [Steven Feuerstein's Recommendations for Unit Testing PL/SQL Programs](http://stevenfeuersteinonplsql.blogspot.com/2015/03/recommendations-for-unit-testing-plsql.html)
 * [utPLSQL V2 Documentation](https://utplsql.github.io/docs/index.html)
 * [utPLSQL V3 on GitHub](https://github.com/utPLSQL/utPLSQL)
 
-# Definitions
+## Definitions
+See these pages for helpful definitions.
+
 * [[Definitions for XUnit|Definitions-for-XUnit]]
 * [[Definitions for JUnit|Definitions-for-JUnit]]
 * [[Definitions for Oracle Database|Definitions-for-Oracle-Database]]
 * [[Definitions for wtPLSQL|Definitions-for-wtPLSQL]]
 * [[Definitions for JUnit for Jenkins|Definitions-for-JUnit-XML-for-Jenkins]]
 
-# Background
+## Background
 Because of his reputation with Oracle's PL/SQL, Steven Feuerstein's utPLSQL has been widely adopted.  However, maintenance of the utPLSQL source code has become a problem with the latest utPLSQL V2 releases.  Inspection of the utPLSQL V2 source code reveals some very complex code pathways.  Much of this results from the layering of the V1 API on top of the V2 implementation.  There is no documentation on how the V1 layering was intended to work.  There is no documentation on the overall design of the V2 implementation.  There is no documentation on how to use the V2 API.  (Kudos to @PaulWalkerUK for an amazing job of maintaining the V2 code set.)  As a result, most all unit tests written with utPLSQL V2 use the V1 APIs.
 
 The utPLSQL V3 project has taken a "clean sheet" approach.  While the complexity of the underlying utPLSQL V2 code set is no longer a problem, V3 is incompatable with V1 and V2.  (The V3 project intends to resolve this problem at some point.)  Additionally, the utPLSQL V3 project has taken a distinctly object oriented direction.  This is apropos, given that Steven Feuerstein subtitles utPLSQL as "JUnit for PLSQL".  The V3 project has also adopted other aspects of JUnit testing like annotations.  It is a clever and useful approach and will be familiar to Java developers.
 
 Before the "clean sheet" approach was adopted, the V3 team reviewed what is now the [utPLSQL_Lite project](https://github.com/DDieterich/utplsql_lite).  The utPSQL_Lite project was not a "clean sheet" approach and did not include any direction toward object oriented.  As described in the project, utPSQL_Lite was an effort to create a simplified utPLSQL core with the use of add-ons to achieve additional functionality.  This project, wtPLSQL, is based on the results of the utPLSQL_Lite project.
 
-# Goals
+## Goals
 There are many different kinds of [Software Testing](https://en.wikipedia.org/wiki/Software_testing).  This project focuses on the **dynamic**, **white box** testing of **Oracle Database Objects**.
 
-## Dynamic Testing
+### Dynamic Testing
 [Testing that takes place when the program itself is run.](https://en.wikipedia.org/wiki/Software_testing#Static_vs._dynamic_testing)
 
 wtPLSQL supports testing of source code during its execution.  It is not a static code analyzer or a guide for review meetings.
 
-## White Box Testing
+### White Box Testing
 [Tests internal structures or workings of a program](https://en.wikipedia.org/wiki/Software_testing#White-box_testing)
 
 The [essence of white box testing](https://en.wikipedia.org/wiki/White-box_testing#Overview) is the careful testing of the application at the source code level to prevent any hidden errors later on.  A key measure of completeness for this kind of testing is the [code coverage](https://en.wikipedia.org/wiki/Code_coverage) of the test.  The goal of a complete white box test is 100% code coverage.  This does not guarantee all aspects of the code have been tested, but it does ensure that all pathways have been tested.
 
 * Code coverage must be deeply integrated into the design.
 
-## Oracle Database Objects
+### Oracle Database Objects
 [Some of the (database) objects that schemas can contain are Packages, Procedures, Functions, Triggers, and Views.](https://docs.oracle.com/database/122/CNCPT/tables-and-table-clusters.htm#GUID-7567BE77-AFC0-446C-832A-FCC1337DEED8)
 
 utPLSQL V1 and V2 were targeted for the testing of PL/SQL packages.  However, other database objects need to be tested as well.  PL/SQL procedures and functions that are created outside of packages need to be tested.  Triggers contain PL/SQL and need to be tested.  With the addition on inline functions in SQL, views can contain PL/SQL as well.  [Oracle Type Bodies](https://docs.oracle.com/database/122/ADOBJ/object-methods.htm#ADOBJ00202) also include PL/SQL procedures and functions.  All of these database objects can be tested with wtPSQL.
@@ -56,7 +63,7 @@ utPLSQL V1 and V2 were targeted for the testing of PL/SQL packages.  However, ot
 
 
 
-# Unit Testing
+## Unit Testing
 
 Compared to the concept of white box testing, unit testing has become a very controversial concept.  Two controversial unit test principles are:
 * Isolated - A unit test should [usually not go outside of its own class boundary](https://en.wikipedia.org/wiki/Unit_testing#Description)
@@ -66,11 +73,11 @@ Compared to the concept of white box testing, unit testing has become a very con
 
 [XUnit](https://martinfowler.com/bliki/Xunit.html)
 
-# Test Driven Development
+## Test Driven Development
 
 [Test Driven Development](http://agiledata.org/essays/tdd.html)
 
-# Random Thoughts
+## Random Thoughts
 
 * PL/SQL IDE friendly
   * GUI based editor
@@ -79,7 +86,9 @@ Compared to the concept of white box testing, unit testing has become a very con
 * Optional Continuous Integration - Hudson/Jenkins
 * Optional APEX Integration
 
-# Features Added to V2
+## Features Added
+
+The following wtPLSQL features have been added to the utPSQL V2 features.
 
 * Split functionality into core and add-ons.
 * Include code coverage in core.
@@ -90,7 +99,8 @@ Compared to the concept of white box testing, unit testing has become a very con
 * PL/SQL driven testing.
 * Unit testing non-package objects like table triggers and type bodies
 
-# Features Removed from V2
+## Features Removed
+The following wtPLSQL features have been removed from the utPSQL V2 features.
 
 * **utPLSQL V2 Functionality and APIs** - In utPLSQL V2, an extensive set of additional functionality and APIs were added to the existing V1 functionality and APIs.  These were installed as part of the core.  In wtPLSQL, these V2 functionality and APIs will be part of an add-on.
 * **Required “prefixes” on names** - In utPLSQL V2, prefixes were required to run unit tests.  In wtPLSQL, prefixes will be optional.  If enabled, prefixes can be used to limit which test cases are executed.
