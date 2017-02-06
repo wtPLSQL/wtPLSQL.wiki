@@ -1,4 +1,5 @@
 Contents
+
 1. [History](#history)
 1. [Definitions](#definitions)
 1. [Background](#background)
