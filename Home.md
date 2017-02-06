@@ -3,6 +3,8 @@
 1. [Definitions](#definitions)
 1. [Background](#background)
 1. [Goals](#goals)
+  1. [Simple Framework](#simple-framework)
+  1. [Robust Framework](#robust-framework)
   1. [Dynamic Testing](#dynamic-testing)
   1. [White Box Testing](#white-box-testing)
   1. [Oracle Database Objects](#oracle-database-objects)
@@ -39,7 +41,19 @@ The utPLSQL V3 project has taken a "clean sheet" approach.  While the complexity
 Before the "clean sheet" approach was adopted, the V3 team reviewed what is now the [utPLSQL_Lite project](https://github.com/DDieterich/utplsql_lite).  The utPSQL_Lite project was not a "clean sheet" approach and did not include any direction toward object oriented.  As described in the project, utPSQL_Lite was an effort to create a simplified utPLSQL core with the use of add-ons to achieve additional functionality.  This project, wtPLSQL, is a continuation (fork) of the utPLSQL_Lite project.
 
 ## Goals
-There are many different kinds of [Software Testing](https://en.wikipedia.org/wiki/Software_testing).  This project focuses on the **dynamic**, **white box** testing of **Oracle Database Objects**.
+This project focuses on providing a **simple**, yet **robust**, framework for **dynamic**, **white box** testing of **Oracle Database Objects**.
+
+### Simple Framework
+[Kent wants people to control their own environment, so he liked to have each team build the framework themselves](https://martinfowler.com/bliki/Xunit.html)
+
+wtPLSQL is an attempt to allow PL/SQL developers to be PL/SQL developers.  The test suites are entirely user-written in PL/SQL.  The framework supplies resources for collecting and reporting information on those test suites.  Through its simplified architecture and open source approach, extensions of the functionality are relatively easy.
+
+### Robust Framework
+[Robustness is the ability of a computer system to cope with errors during execution](https://en.wikipedia.org/wiki/Robustness_(computer_science))
+
+wtPLSQL includes provisions for the following errors during execution:
+* Un-handled test suite exceptions
+* Storage of a large test suite result sets
 
 ### Dynamic Testing
 [Testing that takes place when the program itself is run.](https://en.wikipedia.org/wiki/Software_testing#Static_vs._dynamic_testing)
@@ -71,15 +85,14 @@ As mentioned above, white box testing can occur at various levels of development
 ### Isolation
 A unit test should [usually not go outside of its own class boundary](https://en.wikipedia.org/wiki/Unit_testing#Description)
 
-In OO (object oriented) programming, object data is transient.  This is due to the nature of object instantiation.  Persistence of object data beyond the instance of an object is banished to non-OO systems.  Since the unit test movement gained its largest following in OO systems, the idea of testing persisted object data is not a high priority.  This has evolved into the idea that testing a database interface should always involve the use of a [fake or mock](https://en.wikipedia.org/wiki/Test-driven_development#Fakes.2C_mocks_and_integration_tests) to **isolate** the unit under test from other influences.  The implementation of transaction intensive systems reveals the complexity of the underlying fake and the difficulty in determining how much functionality to include in the fake, especially when the storage of the data is the main purpose for the system.  By removing the focus on unit level testing, wtPLSQL avoids this controversial aspect by allowing a unit test on a DBOUT to integrate functionality from other system components.
+In OO (object oriented) programming, object data is transient.  This is due to the nature of object instantiation.  Persistence of object data beyond the instance of an object is banished to non-OO components.  Since the unit test movement gained its largest following in OO, the idea of testing persisted object data is an unfortunate distraction.  This has evolved into the idea that testing a database interface should always involve the use of a [fake or mock](https://en.wikipedia.org/wiki/Test-driven_development#Fakes.2C_mocks_and_integration_tests) to **isolate** the unit under test from the influence of these non-OO components.
+
+Transactional data (ACID compliance) introduces a complexity to the persistence of object data. Attempting to fake this complexity is very difficult.  Particularly difficulty is the determination of how much functionality to include in the fake, especially when the storage of the data is the main purpose for the system.  By removing the focus on unit level testing (i.e. removing the need for **isolation**), wtPLSQL avoids this controversial aspect by allowing a unit test on a DBOUT to integrate functionality from other system components.
 
 ### Transience
 A unit test should set up a known good state before the tests and [return to the original state after the tests](https://en.wikipedia.org/wiki/XUnit#Test_fixtures)
 
-
-* Result storage is critical for large test suites.
-
-[XUnit](https://martinfowler.com/bliki/Xunit.html)
+There are many arguments to be made regarding the idea of a known good state in a database.  At its simplest level, this could imply a need to leave the data in the database unchanged after a unit test.
 
 ## Test Driven Development
 
