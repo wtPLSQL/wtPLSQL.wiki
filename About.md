@@ -86,7 +86,7 @@ As mentioned above, white box testing can occur at various levels of development
 * integration testing
 * regression testing.
 
-This project focuses on white box testing instead of unit testing in order to avoid some controversial aspects of unit testing, namely isolation and transience.
+The wtPLSQL project focuses on white box testing instead of unit testing in order to avoid some controversial aspects of unit testing, namely isolation and transience.
 
 ### Isolation
 A unit test should [usually not go outside of its own class boundary](https://en.wikipedia.org/wiki/Unit_testing#Description)
@@ -98,17 +98,17 @@ Transactional data (ACID compliance) introduces a complexity to the persistence 
 ### Transience
 A unit test should set up a known good state before the tests and [return to the original state after the tests](https://en.wikipedia.org/wiki/XUnit#Test_fixtures)
 
-There are many arguments to be made regarding the idea of a known good state in a database.  The only sure way to achieve a known good state is to leave the the database unchanged after a unit test.  Ideally, a process that would setup (insert) and tear down (delete) data in the database could leave the database unchanged.  However, many Oracle database implementations include additional functionality that make this more difficult.
+There are many arguments to be made regarding the idea of a known good state in a database.  The only sure way to achieve a known good state is to leave the the database unchanged after a unit test.  Ideally, changes made by a test process would be **transient**, that is the process would setup (insert) and tear down (delete) data in the database.  However, many Oracle database implementations include additional functionality that can make this difficult.
 * Complex data setup
-* Additional processing called by the DBOUT that is unknown or poorly defined
+* Additional processing that is unknown or poorly defined
 * Built-in auditing
 
-Unit testing of a DBOUT that is actually considered integration testing of other database objects (no mocks or fakes) is not bound by the transience aspect.  Artifacts from multiple test runs can remain in the database after the testing is complete.  Additionally, artifacts from previous tests can reveal unexpected problems with other data remaining in the database.  Revealing these unexpected problems is a positive side effect of not implementing transience for database storage.  (This is white box testing, not test driven development.)
+Integration testing of a DBOUT with other database objects (no mocks or fakes) is not bound by the **transience** aspect.  Artifacts from multiple test runs can remain in the database after the testing is complete.  Additionally, artifacts from previous tests can help identify other problems in the database.
 
 ## Test Driven Development
 With TDD (Test Driven Development), [you write a test before you write just enough production code to fulfill that test](http://agiledata.org/essays/tdd.html)
 
-White box testing is not test driven development.  100% code coverage is not a goal of TDD and is not desirable under the TDD approach to development.  Conversely, isolation and transience are welcomed mechanisms to assist in getting tests to pass quickly in TDD.
+White box testing is not test driven development.  100% code coverage is not desirable under the TDD approach.  Conversely, isolation and transience are welcomed mechanisms to assist in getting tests to pass quickly in TDD.
 
 ## Random Thoughts
 
@@ -116,8 +116,6 @@ White box testing is not test driven development.  100% code coverage is not a g
   * GUI based editor
   * Automated formatting of query results
   * DBMS_OUTPUT
-* Optional Continuous Integration - Hudson/Jenkins
-* Optional APEX Integration
 
 ## Features Added
 
@@ -127,8 +125,8 @@ The following wtPLSQL features have been added to the utPSQL V2 features.
 * Include code coverage in core.
 * Testing of private procedures/functions within a package.
 * Able to run ad-hoc assertions (outside of Test Suite).
-* Simplified installation/repository
-* Defined upgrade path from utPLSQL V2
+* Simplified installation
+* Defined upgrade path from utPLSQL V1 or V2.
 * PL/SQL driven testing.
 * Unit testing non-package objects like table triggers and type bodies
 
