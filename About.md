@@ -12,7 +12,7 @@
   1. [Isolation](#isolation)
   1. [Transience](#transience)
 1. [Test Driven Development](#test-driven-development)
-1. [Random Thoughts](#random-thoughts)
+1. [IDE Friendly](#ide-friendly)
 1. [Features Added](#features-added)
 1. [Features Removed](#features-removed)
 
@@ -82,11 +82,11 @@ In wtPLSQL, the DBOUT can be any of the following PL/SQL objects:
 
 ## Unit Testing
 As mentioned above, white box testing can occur at various levels of development, including:
-* unit testing
+* **unit testing**
 * integration testing
 * regression testing.
 
-The wtPLSQL project focuses on white box testing instead of unit testing in order to avoid some controversial aspects of unit testing, namely isolation and transience.
+The wtPLSQL project focuses on white box testing instead of **unit testing** in order to avoid some controversial aspects of unit testing, namely isolation and transience.
 
 ### Isolation
 A unit test should [usually not go outside of its own class boundary](https://en.wikipedia.org/wiki/Unit_testing#Description)
@@ -106,19 +106,14 @@ There are many arguments to be made regarding the idea of a known good state in 
 Integration testing of a DBOUT with other database objects (no mocks or fakes) is not bound by the **transience** aspect.  Artifacts from multiple test runs can remain in the database after the testing is complete.  Additionally, artifacts from previous tests can help identify other problems in the database.
 
 ## Test Driven Development
-With TDD (Test Driven Development), [you write a test before you write just enough production code to fulfill that test](http://agiledata.org/essays/tdd.html)
+With **TDD** (Test Driven Development), [you write a test before you write just enough production code to fulfill that test](http://agiledata.org/essays/tdd.html)
 
-White box testing is not test driven development.  100% code coverage is not desirable under the TDD approach.  Conversely, isolation and transience are welcomed mechanisms to assist in getting tests to pass quickly in TDD.
+White box testing is not test driven development.  100% code coverage is not desirable under the **TDD** approach.  Conversely, isolation and transience are welcomed mechanisms to assist in getting tests to pass quickly in **TDD**.
 
-## Random Thoughts
-
-* PL/SQL IDE friendly
-  * GUI based editor
-  * Automated formatting of query results
-  * DBMS_OUTPUT
+## IDE Friendly
+Things to make wtPLSQL more IDE friendly?  (Interactive Development Environments like SQL*Developer and TOAD)
 
 ## Features Added
-
 The following wtPLSQL features have been added to the utPSQL V2 features.
 
 * Split functionality into core and options.
