@@ -5,6 +5,8 @@ These options are included in the wtPLSQL, but not installed.  A separate instal
 * utPLSQL V2 Compatable APIs (Unavailable)
 * Registration and Results Repository (Unavailable)
 * Oracle 12c Testing (TBD)
+* Reports for Hudson/Jenkins (Unavailable)
+* APEX Integration (Unavailable)
 
 ### External Options
 These options are available from other projects and/or websites.
