@@ -9,9 +9,9 @@
   1. [White Box Testing](#white-box-testing)
   1. [Oracle Database Objects](#oracle-database-objects)
 1. [Unit Testing](#unit-testing)
-  1. [Isolation](#isolation)
-  1. [Transience](#transience)
-1. [Test Driven Development](#test-driven-development)
+  1. [Optional Isolation](#optional-isolation)
+  1. [Optional Transience](#optional-transience)
+1. [Not Test Driven Development](#not-test-driven-development)
 1. [IDE Friendly](#ide-friendly)
 1. [Features Added](#features-added)
 1. [Features Removed](#features-removed)
@@ -88,14 +88,14 @@ As mentioned above, white box testing can occur at various levels of development
 
 The wtPLSQL project focuses on white box testing instead of **unit testing** in order to avoid some controversial aspects of unit testing, namely isolation and transience.
 
-### Isolation
+### Optional Isolation
 A unit test should [usually not go outside of its own class boundary](https://en.wikipedia.org/wiki/Unit_testing#Description)
 
 In OO (object oriented) programming, object data is transient.  This is due to the nature of object instantiation.  Persistence of object data beyond the instance of an object is banished to non-OO components.  Since the unit test movement gained its largest following in OO, the idea of testing persisted object data is an unfortunate distraction.  This has evolved into the idea that testing a database interface should always involve the use of a [fake or mock](https://en.wikipedia.org/wiki/Test-driven_development#Fakes.2C_mocks_and_integration_tests) to **isolate** the unit under test from the influence of these non-OO components.
 
 Transactional data (ACID compliance) introduces a complexity to the persistence of object data. Attempting to fake this complexity is very difficult.  Particularly difficult is the determination of how much functionality to include in the fake, especially when the storage of the data is the main purpose for the system.  By removing the focus on unit level testing (i.e. removing the need for **isolation**), wtPLSQL allows a "unit test" on a DBOUT to integrate functionality from other system components.
 
-### Transience
+### Optional Transience
 A unit test should set up a known good state before the tests and [return to the original state after the tests](https://en.wikipedia.org/wiki/XUnit#Test_fixtures)
 
 There are many arguments to be made regarding the idea of a known good state in a database.  The only sure way to achieve a known good state is to leave the the database unchanged after a unit test.  Ideally, changes made by a test process would be **transient**, that is the process would setup (insert) and tear down (delete) data in the database.  However, many Oracle database implementations include additional functionality that can make this difficult.
@@ -105,7 +105,7 @@ There are many arguments to be made regarding the idea of a known good state in 
 
 Integration testing of a DBOUT with other database objects (no mocks or fakes) is not bound by the **transience** aspect.  Artifacts from multiple test runs can remain in the database after the testing is complete.  Additionally, artifacts from previous tests can help identify other problems in the database.
 
-## Test Driven Development
+## Not Test Driven Development
 With **TDD** (Test Driven Development), [you write a test before you write just enough production code to fulfill that test](http://agiledata.org/essays/tdd.html)
 
 White box testing is not test driven development.  100% code coverage is not desirable under the **TDD** approach.  Conversely, isolation and transience are welcomed mechanisms to assist in getting tests to pass quickly in **TDD**.
