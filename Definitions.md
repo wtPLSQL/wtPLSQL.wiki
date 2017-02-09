@@ -1,7 +1,7 @@
 Contents
 
-[Java|java]
-[JUnit|junit]
+1. [Definitions for Java](#java)
+1. [Definitions for JUnit](#junit)
 
 ## Java
 These Java definitions are provided for reference
