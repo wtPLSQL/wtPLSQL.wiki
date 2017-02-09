@@ -2,9 +2,11 @@ Contents
 
 1. [Definitions for Java](#java)
 1. [Definitions for JUnit](#junit)
-1. [Definitions for JUnit XML For Jenkins](junit-xml-for-jenkins)
+1. [Definitions for JUnit XML For Jenkins](#junit-xml-for-jenkins)
+1. [Definitions for Oracle Database](#oracle-database)
 
-## Java
+***
+# Java
 These Java definitions are provided for reference
 
 ###Object
@@ -12,7 +14,8 @@ In computer science, an object can be a variable, a data structure, or a functio
 ###Class
 In object-oriented programming, a class is an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods) ([Class (Computer Programming) at Wikipedia](https://en.wikipedia.org/wiki/Class_(computer_programming)))
 
-## JUnit
+***
+# JUnit
 These definitions were taken from the [JUnit Team at GitHub](https://github.com/junit-team/junit/wiki)
 
 ### Assertion
@@ -26,7 +29,8 @@ From version 4.11, JUnit will by default use a deterministic, but not predictabl
 ### Test Fixture
 A test fixture is a fixed state of a set of objects used as a baseline for running tests. The purpose of a test fixture is to ensure that there is a well known and fixed environment in which tests are run so that results are repeatable.
 
-## JUnit XML For Jenkins
+***
+# JUnit XML For Jenkins
 These definitions are based around the JUnit XML for Jenkins requirement.  There is some translating required as the Oracle database is relational, not object oriented.  Additionally, the Jenkins XML specification has some nuances that are not obvious.
 [How Jenkins CI Parses and Displays JUnit Output](http://nelsonwells.net/2012/09/how-jenkins-ci-parses-and-displays-junit-output/)
 [Jenkins vs JUnit XML Format](https://pzolee.blogs.balabit.com/2012/11/jenkins-vs-junit-xml-format/)
@@ -41,3 +45,12 @@ Simple PASS/FAIL test.
 Collection of Assertions with a common Class.
 ### TestSuite
 Collection of TestCases.
+
+***
+# Oracle Database
+Note: Some Oracle database terms overlap with Object Oriented terms.
+
+### Database Object
+Listed in USER_OBJECTS.  Examples include packages, types, and tables.
+### Schema
+Database owner of a database object.
