@@ -2,6 +2,7 @@ Contents
 
 1. [Definitions for Java](#java)
 1. [Definitions for JUnit](#junit)
+1. [Definitions for JUnit XML For Jenkins](junit-xml-for-jenkins)
 
 ## Java
 These Java definitions are provided for reference
@@ -24,3 +25,19 @@ Using Suite as a test runner allows you to manually build a suite containing tes
 From version 4.11, JUnit will by default use a deterministic, but not predictable, order(MethodSorters.DEFAULT). To change the test execution order simply annotate your test class using @FixMethodOrder and specify one of the available MethodSorters
 ### Test Fixture
 A test fixture is a fixed state of a set of objects used as a baseline for running tests. The purpose of a test fixture is to ensure that there is a well known and fixed environment in which tests are run so that results are repeatable.
+
+## JUnit XML For Jenkins
+These definitions are based around the JUnit XML for Jenkins requirement.  There is some translating required as the Oracle database is relational, not object oriented.  Additionally, the Jenkins XML specification has some nuances that are not obvious.
+[How Jenkins CI Parses and Displays JUnit Output](http://nelsonwells.net/2012/09/how-jenkins-ci-parses-and-displays-junit-output/)
+[Jenkins vs JUnit XML Format](https://pzolee.blogs.balabit.com/2012/11/jenkins-vs-junit-xml-format/)
+
+### Class
+Java Unit Under Tested (UUT).  In the Oracle database, this equates to a database object
+### Package
+Collection of Classes.  In the Oracle database, this equates to a database schema.
+### Assertion
+Simple PASS/FAIL test.
+### TestCase
+Collection of Assertions with a common Class.
+### TestSuite
+Collection of TestCases.
