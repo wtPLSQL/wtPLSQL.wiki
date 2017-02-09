@@ -1,6 +1,5 @@
 ### Contents
 1. [History](#history)
-1. [Definitions](#definitions)
 1. [Background](#background)
 1. [Goals](#goals)
   1. [Simple Framework](#simple-framework)
@@ -23,15 +22,6 @@ Following are some links regarding the history of utPLSQL.
 * [Steven Feuerstein's Recommendations for Unit Testing PL/SQL Programs](http://stevenfeuersteinonplsql.blogspot.com/2015/03/recommendations-for-unit-testing-plsql.html)
 * [utPLSQL V2 Documentation](https://utplsql.github.io/docs/index.html)
 * [utPLSQL V3 on GitHub](https://github.com/utPLSQL/utPLSQL)
-
-## Definitions
-See these pages for helpful definitions.
-
-* [[Definitions for XUnit|Definitions-for-XUnit]]
-* [[Definitions for JUnit|Definitions-for-JUnit]]
-* [[Definitions for Oracle Database|Definitions-for-Oracle-Database]]
-* [[Definitions for wtPLSQL|Definitions-for-wtPLSQL]]
-* [[Definitions for JUnit for Jenkins|Definitions-for-JUnit-XML-for-Jenkins]]
 
 ## Background
 Because of his reputation with Oracle's PL/SQL, Steven Feuerstein's utPLSQL has been widely adopted.  However, maintenance of the utPLSQL source code has become a problem with the latest utPLSQL V2 releases.  Inspection of the utPLSQL V2 source code reveals some very complex code pathways.  Much of this results from the layering of the V1 API on top of the V2 implementation.  There is no documentation on how the V1 layering was intended to work.  There is no documentation on the overall design of the V2 implementation.  There is no documentation on how to use the V2 API.  (Kudos to @PaulWalkerUK for an amazing job of maintaining the V2 code set.)  As a result, most all unit tests written with utPLSQL V2 use the V1 APIs.
