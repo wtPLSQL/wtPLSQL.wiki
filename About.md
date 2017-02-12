@@ -11,9 +11,6 @@
   1. [Optional Isolation](#optional-isolation)
   1. [Optional Transience](#optional-transience)
 1. [Not Test Driven Development](#not-test-driven-development)
-1. [IDE Friendly](#ide-friendly)
-1. [Features Added](#features-added)
-1. [Features Removed](#features-removed)
 
 ## History
 Following are some links regarding the history of utPLSQL.
@@ -99,28 +96,3 @@ Integration testing of a DBOUT with other database objects (no mocks or fakes) i
 With **TDD** (Test Driven Development), [you write a test before you write just enough production code to fulfill that test](http://agiledata.org/essays/tdd.html)
 
 White box testing is not test driven development.  100% code coverage is not desirable under the **TDD** approach.  Conversely, isolation and transience are welcomed mechanisms to assist in getting tests to pass quickly in **TDD**.
-
-## IDE Friendly
-Things to make wtPLSQL more IDE friendly?  (Interactive Development Environments like SQL*Developer and TOAD)
-
-## Features Added
-The following wtPLSQL features have been added to the utPSQL V2 features.
-
-* Split functionality into core and options.
-* Include code coverage in core.
-* Testing of private procedures/functions within a package.
-* Able to run ad-hoc assertions (outside of Test Suite).
-* Simpler installation scripts.
-* Defined upgrade path from utPLSQL V1 or V2.
-* PL/SQL driven testing.
-* Unit testing non-package objects like table triggers and type bodies
-
-## Features Removed
-The following wtPLSQL features have been removed from the utPSQL V2 features.
-
-* **utPLSQL V2 Functionality and APIs** - In utPLSQL V2, an extensive set of additional functionality and APIs were added to the existing V1 functionality and APIs.  These were installed as part of the core.  In wtPLSQL, these V2 functionality and APIs will be part of an option.
-* **Required “prefixes” on names** - In utPLSQL V2, prefixes were required to run unit tests.  In wtPLSQL, prefixes will be optional.  If enabled, prefixes can be used to limit which test cases are executed.
-* **Required setup and teardown procedures** - In utPLSQL V2, setup and teardown procedures were required in each test suite.  V2 also has a "per method setup" parameter to control startup and teardown timing/sequencing.  In wtPSQL, setup and teardown will be optional.  Setup and teardown can be written into a test suite package, or called automatically if prefixes are defined.  The "per method setup" parameter remains available to control startup and teardown timing.
-* **Pre­setup of TestSuite/TestCase configuration** - In utPLSQL V2, there is an option to configure test suites and test cases for automated execution.  In wtPLSQL, this configuration will been moved into an option.
-* **Compatibility with older Oracle database versions** - In utPLSQL V2, an extensive amount of source code is dedicated to the detection and adaptation of previous releases of Oracle, as far back as Oracle database version 6.  In wtPLSQL, the minimum edition of the oldest available Oracle database version will be required. Currently, Oracle XE 11gR2 is the minimum edition of the oldest available Oracle database version. Any testing of features in Oracle database releases beyond Oracle 11g XE will be included in Oracle edition and database version specific "options".
-* **Single step installation** - In utPLSQL, a very sophisticated set of installation scripts was available.  The source code for these scripts is very complex.  wtPLSQL will use simpler installation scripts.  Each option will have it's own installation.  This will require multiple installation steps on the part of the DBA. (Simplicity of coding has priority over convenience of installation)
