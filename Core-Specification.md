@@ -34,6 +34,3 @@ Things to make wtPLSQL more IDE friendly?  (Interactive Development Environments
 
 # Minimum Installation
 In utPLSQL V2, an extensive amount of source code is dedicated to the detection and adaptation of previous releases of Oracle, as far back as Oracle database version 6.  In wtPLSQL, the minimum edition of the oldest available Oracle database version will be required. Currently, Oracle XE 11gR2 is the minimum edition of the oldest available Oracle database version. Any testing of features in Oracle database releases beyond Oracle 11g XE will be included in Oracle edition and database version specific "options".
-
-* **utPLSQL V2 Functionality and APIs** - In utPLSQL V2, an extensive set of additional functionality and APIs were added to the existing V1 functionality and APIs.  These were installed as part of the core.  In wtPLSQL, these V2 functionality and APIs will be part of an option.
-* **Pre­setup of TestSuite/TestCase configuration** - In utPLSQL V2, there is an option to configure test suites and test cases for automated execution.  In wtPLSQL, this configuration will been moved into an option.
