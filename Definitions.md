@@ -24,10 +24,10 @@ Collection of Assertions within a PL/SQL package procedure.  Other software incl
 Collection of TestCases with a common DOUT within a PL/SQL package.  TestCases are executed in alphanumeric order.  Each TestSuite is custom written.
 
 ### Test runner
-The UTPLSQL.run procedure installed as part of the utPLSQL software.
+The WTPLSQL.run procedure installed as part of the wtPLSQL software.
 
 ### Test Package
-Synonymous with Test Suite. This is the PL/SQL package that is run by the Test Runner "UTPLSQL.run".  The name of the Test Suite is taken from the name of this package.
+Synonymous with Test Suite. This is the PL/SQL package that is run by the Test Runner "WTPLSQL.run".  The name of the Test Suite is taken from the name of this package.
 
 ***
 # Oracle Database
