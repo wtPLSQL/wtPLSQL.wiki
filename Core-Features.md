@@ -1,7 +1,7 @@
 ### Contents
 
-1. [Background](#Background)
-1. [PL/SQL Driven Testing](#PL/SQL-Driven-Testing)
+1. [Background](#background)
+1. [PL/SQL Driven Testing](#plsql-driven-testing)
 1. Test anything in the Oracle database
 1. Private Procedure/Function Testing within a Package
 1. Built-in Code Coverage
@@ -14,7 +14,7 @@
 
 When the WTPLSQL.test_run procedure is called, a Test Runner package name is passed in as a parameter.  The "WTPLSQL_RUN" procedure in the Test Runner is called after the DBOUT and IGNORED_LINES are determined.  An exception handler is used in the WTPLSQL package to catch any exceptions raised from a Test Runner Package.  Results from assertions are immediately stored in a Nested Table in the WTPLSQL package.  After the Test Runner completes execution, the results are transfered into temporary tables.  Additionaly, the WTPLSQL.test_all procedure will locate all Test Runner packages (containing the WTPLSQL_RUN procedure) and execute them with the WTPLSQL.test_run procedure.
 
-## PL/SQL Driven Testing
+## PLSQL Driven Testing
 
 User written Test Runner packages are a collections of assertions.  The simplest way to get started with testing is to start create a single assertion in a Test Runner package.  More assertions and supporting PL/SQL can be added to the Test Runner package until white-box testing is complete.  A Test Runner Package can also call other packages.  The Test Runner Package can also be the same as the package being tested (embedded Test Runner).
 
