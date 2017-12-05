@@ -1,4 +1,4 @@
-##Welcome to the wtPLSQL project.
+## Welcome to the wtPLSQL project.
 
 wtPLSQL is a testing framework designed to assist with white-box testing of Oracle database objects.  It is particularly well suited for unit testing and simple integration testing.  It is written in PL/SQL and intended to be used with custom test suites written in PL/SQL.
 
