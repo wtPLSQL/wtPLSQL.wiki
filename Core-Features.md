@@ -15,7 +15,17 @@
 User written Test Runner packages are a collections of assertions.  The simplest way to get started with testing is to start create a single assertion in a Test Runner package.  More assertions and supporting PL/SQL can be added to the Test Runner package until white-box testing is complete.  A Test Runner Package can also call other packages.  The Test Runner package can also be the same as the package being tested (embedded Test Runner).
 
 ## Built-in Code Coverage
-The Datbase Object Under Test, or DBOUT, is a database object that is the target of a set of tests.  An annotation is used to identify the DBOUT in a Test Runner Package.  If the DBOUT annotation is missing from a Test Runner Package, no code coverage data is collected.  If more than one annotation occurs in a Test Runner Package, the first occurance is used.
+The Datbase Object Under Test, or DBOUT, is a database object that is the target of a set of tests.  An annotation is used to identify the DBOUT in a Test Runner Package.  If the DBOUT annotation is missing from a Test Runner Package, no code coverage data is collected.  If more than one annotation occurs in a Test Runner Package, the first occurance is used. 
+ Additional annotations are used to exclude source code lines from the code coverage data.
+
+    DBOUT RegExp:
+       "--%WTPLSQL_set_dbout[(][[:alnum:]_$#]+[)]%--"
+    DBOUT Example Annotation:
+       --%WTPLSQL_set_dbout(SAMPLE_DB_OBJECT)%--
+    Ignore RegExp:`
+       "--%WTPLSQL_(begin|end)_ignore_lines%--"
+    Ignore Example Annotation:
+       --%WTPLSQL_begin_ignore_lines%--`
 
 ## Built-in Schema-wide Testing
 
