@@ -33,20 +33,20 @@ This project focuses on providing a **simple**, yet **robust**, framework for **
 ### Simple Framework
 [Kent wants people to control their own environment, so he liked to have each team build the framework themselves](https://martinfowler.com/bliki/Xunit.html)
 
-wtPLSQL is an attempt to allow PL/SQL developers to be PL/SQL developers.  The test suites are entirely user-written in PL/SQL.  The framework supplies resources for collecting and reporting information on those test suites.  Through its simplified architecture and open source approach, extensions of the functionality are relatively easy.
+wtPLSQL is an attempt to allow PL/SQL developers to be PL/SQL developers.  The test runners are entirely user-written in PL/SQL.  The framework supplies resources for collecting and reporting information on those test suites.  Through its simplified architecture and open source approach, extensions of the functionality are relatively easy.
 
 ### Robust Framework
 [Robustness is the ability of a computer system to cope with errors during execution](https://en.wikipedia.org/wiki/Robustness_(computer_science))
 
 wtPLSQL includes provisions for the following errors during execution:
 * Un-handled test suite exceptions
-* Storage of a large test suite result sets
+* Storage of a large test result sets
 * Isolation of test suite results during concurrent test runs.
 
 ### Dynamic Testing
 [Testing that takes place when the program itself is run.](https://en.wikipedia.org/wiki/Software_testing#Static_vs._dynamic_testing)
 
-wtPLSQL supports testing of source code during its execution.  It is not a static code analyzer or a guide for review meetings.
+wtPLSQL supports testing of source code during its execution.  That is, the source code is executed during testing.  It is not a static code analyzer or a guide for review meetings.
 
 ### White Box Testing
 [Tests internal structures or workings of a program](https://en.wikipedia.org/wiki/Software_testing#White-box_testing)
@@ -58,7 +58,7 @@ An important part of establishing code coverage is identifying what code is bein
 ### Oracle Database Objects
 [Some of the (database) objects that schemas can contain are Packages, Procedures, Functions, Triggers, and Views.](https://docs.oracle.com/database/122/CNCPT/tables-and-table-clusters.htm#GUID-7567BE77-AFC0-446C-832A-FCC1337DEED8)
 
-utPLSQL V1 and V2 were targeted for the testing of PL/SQL packages.  However, other database objects need to be tested as well.  PL/SQL procedures and functions that are created outside of packages need to be tested.  Triggers contain PL/SQL and need to be tested.  With the addition on inline functions in SQL, views can contain PL/SQL as well.  [Oracle Type Bodies](https://docs.oracle.com/database/122/ADOBJ/object-methods.htm#ADOBJ00202) also include PL/SQL procedures and functions.  All of these database objects can be tested with wtPSQL.
+utPLSQL V1 and V2 targeted PL/SQL packages for the testing.  However, other database objects need to be tested as well.  PL/SQL procedures and functions that are created outside of packages need to be tested.  Triggers containing PL/SQL need to be tested.  With the addition of inline functions in SQL, views can contain PL/SQL as well.  [Oracle Type Bodies](https://docs.oracle.com/database/122/ADOBJ/object-methods.htm#ADOBJ00202) also include PL/SQL procedures and functions.  All of these database objects can be tested with wtPSQL.
 
 In wtPLSQL, the DBOUT can be any of the following PL/SQL objects:
 * Packages
