@@ -5,7 +5,7 @@
 1. [Private Procedure Testing within a Package](#private-procedure-testing-within-a-package)
 1. [Stand Alone Assertion Execution](#stand-alone-assertion-execution)
 1. [Optional Setup and Teardown](#optional-setup-and-teardown)
-1, [Simpler Installation Scripts](#simpler-installation-scripts)
+1. [Simpler Installation Scripts](#simpler-installation-scripts)
 1. [Test Anything in the Oracle Database](#test-anything-in-the-oracle-database)
 1. [Test Result Capture and Reporting](#test-result-capture-and-reporting)
 1. [Minimal Database Footprint](#minimal-database-footprint)
