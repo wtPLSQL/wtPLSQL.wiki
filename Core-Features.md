@@ -1,6 +1,5 @@
 ### Contents
 
-1. [Background](#background)
 1. [PL/SQL Driven Testing](#plsql-driven-testing)
 1. Test anything in the Oracle database
 1. Private Procedure/Function Testing within a Package
@@ -8,11 +7,8 @@
 1. Test Result Capture and Reporting
 1. Stand Alone Assertion Execution
 1. Schema-wide Testing
-1. Minimal Database Footprint
-
-## Background
-
-When the WTPLSQL.test_run procedure is called, a Test Runner package name is passed in as a parameter.  The "WTPLSQL_RUN" procedure in the Test Runner is called after the DBOUT and IGNORED_LINES are determined.  An exception handler is used in the WTPLSQL package to catch any exceptions raised from a Test Runner Package.  Results from assertions are immediately stored in a Nested Table in the WTPLSQL package.  After the Test Runner completes execution, the results are transfered into temporary tables.  Additionaly, the WTPLSQL.test_all procedure will locate all Test Runner packages (containing the WTPLSQL_RUN procedure) and execute them with the WTPLSQL.test_run procedure.
+1. [Minimal Database Footprint](#minimal-database-footprint)
+1. [Operation Overview](#operation-overview)
 
 ## PLSQL Driven Testing
 
@@ -55,5 +51,10 @@ In utPLSQL V2, a very sophisticated set of installation scripts are available.  
 ## IDE Friendly
 Things to make wtPLSQL more IDE friendly?  (Interactive Development Environments like SQL*Developer and TOAD)
 
-# Minimum Installation
+## Minimal Database Footprint
+
 In utPLSQL V2, an extensive amount of source code is dedicated to the detection and adaptation of previous releases of Oracle, as far back as Oracle database version 6.  In wtPLSQL, the minimum edition of the oldest available Oracle database version will be required. Currently, Oracle XE 11gR2 is the minimum edition of the oldest available Oracle database version. Any testing of features in Oracle database releases beyond Oracle 11g XE will be included in Oracle edition and database version specific "options".
+
+## Operation Overview
+
+When the WTPLSQL.test_run procedure is called, a Test Runner package name is passed in as a parameter.  The "WTPLSQL_RUN" procedure in the Test Runner is called after the DBOUT and IGNORED_LINES are determined.  An exception handler is used in the WTPLSQL package to catch any exceptions raised from a Test Runner Package.  Results from assertions are immediately stored in a Nested Table in the WTPLSQL package.  After the Test Runner completes execution, the results are transfered into temporary tables.  Additionaly, the WTPLSQL.test_all procedure will locate all Test Runner packages (containing the WTPLSQL_RUN procedure) and execute them with the WTPLSQL.test_run procedure.
