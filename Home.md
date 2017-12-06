@@ -4,7 +4,13 @@ wtPLSQL is a testing framework designed to assist with white-box testing of Orac
 
 The [[About page|About]] has more information about the history and philosophy of wtPLSQL.
 
-The [[Options page|Options]] wiki page includes a list of add-ons to wtPLSQL.
+Because it is bounded by few rules, a [[Best Practices page|Best Practices]] describes some guidance for creating Test Runner packages.
+
+The [[Core Features page|Core Features]] introduces the main functionality of wtPLSQL.
+
+The [[Definitions page|Definitions]] includes definitions from many sources to help define the names used in software testing.
+
+The [[Options page|Options]] includes a list of add-ons to wtPLSQL.
 
 
 ***
