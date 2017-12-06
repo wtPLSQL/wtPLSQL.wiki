@@ -9,22 +9,25 @@
 
 ***
 # wtPLSQL
-These a the working definitions for the wtPLSQL project.
-
-### DBOUT
-Database Object Under Test.  Name of the database object being tested.
+These are the working definitions for the wtPLSQL project.
 
 ### Assertion
-Simple PASS/FAIL test.
+A function that performs a single test and records/reports the result.
+
+### DBOUT
+Database Object Under Test.  The database object that is the target of testing.  White-box testing is oriented toward a specific DBOUT.  Code coverage is also oriented toward a specific DBOUT.
+
+### SUT
+System Under Test. One or more database schema that comprise an application or system.  Continuous Integration (CI) testing is typically done at a system level.
 
 ### Testcase
-Collection of Assertions within a PL/SQL package procedure.  Other software included in each Testcase include setup, teardown, and intermediate setups (Test Fixtures).  Assertions are part of the procedure execution.  Each Testcase is custom written.
+A logical grouping of assertions to run happy path, decision tree, boundary condition, and/or fault insertion tests.  May included one or more setup, teardown, and intermediate setups.
 
-### Test runner
-The WTPLSQL.run procedure installed as part of the wtPLSQL software.
+### Test Preconditions
+The database state or setup needed to run a test. Also known as a test context or test fixture.
 
-### Test Package
-Synonymous with Test Suite. This is the PL/SQL package that is run by the Test Runner "WTPLSQL.run".  The name of the Test Suite is taken from the name of this package.
+### Test Runner
+A PL/SQL package that runs test cases.  It always contains a WTPLSQL_RUN procedure.  It may contain DBOUT annotations and/or Ignore Lines annotations.
 
 ***
 # Oracle Database
