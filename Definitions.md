@@ -113,8 +113,8 @@ Collection of TestCases.
 # Java
 These Java definitions are provided for reference
 
-###Object
-In computer science, an object can be a variable, a data structure, or a function, and as such, is a location in memory having a value and possibly referenced by an identifier.([Object (Computer Science) at Wikipedia](https://en.wikipedia.org/wiki/Object_(computer_science)))
+### Object
+In computer science, an object can be a variable, a data structure, or a function, and as such, is a location in memory having a value and possibly referenced by an identifier.  See also [Object at Wikipedia](https://en.wikipedia.org/wiki/Object_(computer_science))
 
-###Class
-In object-oriented programming, a class is an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods) ([Class (Computer Programming) at Wikipedia](https://en.wikipedia.org/wiki/Class_(computer_programming)))
+### Class
+In object-oriented programming, a class is an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods).  See also [Class at Wikipedia](https://en.wikipedia.org/wiki/Class_(computer_programming))
