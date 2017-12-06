@@ -12,7 +12,7 @@
 1. [Operation Overview](#operation-overview)
 
 ## PLSQL Driven Testing
-User written Test Runner packages are a collections of assertions.  The simplest way to get started with testing is to start create a single assertion in a Test Runner package.  More assertions and supporting PL/SQL can be added to the Test Runner package until white-box testing is complete.  A Test Runner Package can also call other packages.  The Test Runner package can also be the same as the package being tested (embedded Test Runner).
+User written Test Runner packages are a collections of assertions.  The simplest way to get started with testing is to create a single assertion in a Test Runner package.  More assertions and supporting PL/SQL can be added to the Test Runner package until white-box testing is complete.  A Test Runner Package can also call other packages.  Groups of assertions can be separated into Test Cases.  The Test Runner package can also be the same package as the package being tested (embedded Test Runner).
 
 ## Test Anything in the Oracle database
 * PL/SQL Packages, Procedures, Functions
