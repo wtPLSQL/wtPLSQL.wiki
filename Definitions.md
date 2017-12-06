@@ -11,7 +11,7 @@
 # wtPLSQL
 These a the working definitions for the wtPLSQL project.
 
-### DOUT
+### DBOUT
 Database Object Under Test.  Name of the database object being tested.
 
 ### Assertion
