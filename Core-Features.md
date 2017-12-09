@@ -46,9 +46,8 @@ wtPLSQL will locate and execute all Test Runner packages in a schema.  This is d
 In utPLSQL V2, executing an assertion outside of the test execution procedure produced an error message.  wtPLSQL allows a single assertion can be executed outside of the WTPLSQL.test_run procedure.  The results of the assertion will be output to DBMS_OUTPUT.  The result is the same when executing a WTPLSQL_RUN procedure in a Test Runner package.
 
 ## Private Procedure Testing within a Package
-One of the difficult parts of testing a package is testing the private "internals" within the package.  With wtPLSQL, the Test Runner procedure (WTPLSQL_RUN) can be included, or embedded, in the package that is being testing.  In this way, the Test Runner has full access to all internal procedures and variables.  It also keeps the package and the test together.  The Test Runner can be "hidden" in the production deployment by using the "PLSQL_CCFLAGS" conditional compilation select directives:
+One of the difficult parts of testing a package is testing the private "internals" within the package.  With wtPLSQL, the Test Runner procedure (WTPLSQL_RUN) can be included, or embedded, in the package that is being testing.  In this way, the Test Runner has full access to all internal procedures and variables.  It also keeps the package and the test together.  The Test Runner can be "hidden" in the production deployment by using the "PLSQL_CCFLAGS" conditional compilation select directives.  If the directive is missing, FALSE is assumed:
 * "WTPLSQL_ENABLE:TRUE"
-* "WTPLSQL_ENABLE:FALSE"
 
 ## Optional Setup and Teardown
 In utPLSQL V2, setup and teardown procedures were required in each test suite.  V2 also has a "per method setup" parameter to control startup and teardown timing/sequencing.  In wtPSQL, setup and teardown are optional.  Setup and teardown are written into a Test Runner package.
