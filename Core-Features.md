@@ -31,7 +31,7 @@ The Datbase Object Under Test, or DBOUT, is a database object that is the target
     Ignore RegExp:`
        "--%WTPLSQL_(begin|end)_ignore_lines%--"
     Ignore Example Annotation:
-       --%WTPLSQL_begin_ignore_lines%--`
+       --%WTPLSQL_begin_ignore_lines%--
 
 DBMS_PROFILER is unable to capture the execution of some types of PL/SQL source.  A table of source code text is maintained to remove these lines from the code coverage counts.
 
