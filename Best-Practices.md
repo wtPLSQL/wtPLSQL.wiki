@@ -3,4 +3,3 @@
 * Use the word "setup" in the names of procedures that peform setup operations.
 * Use the word "teardown" in the names of procedures that peform teardown operations.
 * Use individual procedures to run test cases.  Wrap those procedures with an exception handler to continue with the next test case if an exception is raised.
-* Create a "testcase" variable and pass it to each assertion within the same test case.
