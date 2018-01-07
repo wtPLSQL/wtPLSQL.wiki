@@ -21,17 +21,15 @@ User written Test Runner packages are a collections of assertions.  The simplest
 Because the Test Runner packages are user written, they can be used to test anything in the database.
 
 ## Built-in Code Coverage
-The Datbase Object Under Test, or DBOUT, is a database object that is the target of a set of tests.  An annotation is used to identify the DBOUT in a Test Runner Package.  If the DBOUT annotation is missing from a Test Runner Package, no code coverage data is collected.  If more than one annotation occurs in a Test Runner Package, the first occurance is used. 
- Additional annotations are used to exclude source code lines from the code coverage data.
+The Datbase Object Under Test, or DBOUT, is a database object that is the target of a set of tests.  An annotation is used to identify the DBOUT in a Test Runner Package.  If the DBOUT annotation is missing from a Test Runner Package, no code coverage data is collected.  If more than one annotation occurs in a Test Runner Package, the first occurance in the source code is used. "Ignore" annotations are used to exclude source code lines from the code coverage data.
 
-    DBOUT RegExp:
-       "--%WTPLSQL_set_dbout[(][[:alnum:]_$#]+[)]%--"
-    DBOUT Example Annotation:
-       --%WTPLSQL_set_dbout(SAMPLE_DB_OBJECT)%--
-    Ignore RegExp:`
-       "--%WTPLSQL_(begin|end)_ignore_lines%--"
-    Ignore Example Annotation:
-       --%WTPLSQL_begin_ignore_lines%--
+    DBOUT RegExp: --% WTPLSQL SET DBOUT "[[:alnum:]._$#]+" %--
+
+    DBOUT Example: --% WTPLSQL SET DBOUT "SCHEMA.TEST_ME" %--
+
+    Ignore RegExp: --%WTPLSQL_(begin|end)_ignore_lines%--
+
+    Ignore Example: --%WTPLSQL_begin_ignore_lines%--
 
 DBMS_PROFILER is unable to capture the execution of some types of PL/SQL source.  A table of source code text is maintained to remove these lines from the code coverage counts.
 
