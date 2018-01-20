@@ -38,7 +38,10 @@ DBMS_PROFILER is unable to capture the execution of some types of PL/SQL source.
 ## Built-in Schema-wide Testing
 wtPLSQL will locate and execute all Test Runner packages in a schema.  This is done by finding all packages with a WTPLSQL_RUN procedure that has no parameters.  There is no requirement to pre-define the Test Runners in a schema.
 
-## Test Result Capture and Reporting
+## Test Result Capture
+Test results from assertions executed in a Test Runner package are automatically captured in WTPLSQL database tables.  Results are stored by Test Runner execution.  If specified in the Test Runner, test results are stored by Test Case.  If a DBOUT is specified in the Test Runner, code coverage data is also stored.  All captured data is automatically deleted except for the last 20 runs of any Test Runner.
+
+## Test Result Reporting
 Reporting of the assertion test results is not a included with the execution of the Test Runner(s).  A separate call to a Reporting Package must be executed to display the assertion test results.  This allows the following choices during test execution:
 * **Run the WT_TEXT_REPORT.DBMS_OUT Report** - This is the default Reporting Package to report test results using DBMS_OUTPUT.  Several parameter options are available to change level of detail and report sequencing.
 * **Run an Add-On Reporting Package** - Bespoke reporting packages can be created or downloaded to provide for the exact requirements of test result reporting.
