@@ -12,7 +12,7 @@
 1. [Operation Overview](#operation-overview)
 
 ## PLSQL Driven Testing
-User written Test Runner packages are a collections of assertions.  The simplest way to get started with testing is to create a single assertion in a Test Runner package.  More assertions and supporting PL/SQL can be added to the Test Runner package until white-box testing is complete.  A Test Runner Package can also call other packages.  Groups of assertions can be separated into Test Cases.  The Test Runner package can also be the same package as the package being tested (embedded Test Runner).
+User written Test Runner packages are collections of assertions.  The simplest way to get started with testing is to create a Test Runner package with a single assertion.  After the one assertion is successfully running, more assertions and supporting PL/SQL can be added until white-box testing is complete.  A Test Runner Package can also call other packages.  Groups of assertions can be separated into Test Cases.  The Test Runner package can also be the same package as the package being tested (embedded Test Runner).
 
 ## Test Anything in the Oracle database
 * PL/SQL Packages, Procedures, Functions
@@ -21,15 +21,17 @@ User written Test Runner packages are a collections of assertions.  The simplest
 Because the Test Runner packages are user written, they can be used to test anything in the database.
 
 ## Built-in Code Coverage
-The Datbase Object Under Test, or DBOUT, is a database object that is the target of a set of tests.  An annotation is used to identify the DBOUT in a Test Runner Package.  If the DBOUT annotation is missing from a Test Runner Package, no code coverage data is collected.  If more than one annotation occurs in a Test Runner Package, the first occurance in the source code is used. "Ignore" annotations are used to exclude source code lines from the code coverage data.
+The Database Object Under Test, or DBOUT, is a database object that is the target of the Test Runner.  An annotation is used to identify the DBOUT in a Test Runner Package.  If the DBOUT annotation is missing from a Test Runner Package, no code coverage data is collected.  If more than one annotation occurs in a Test Runner Package, the first occurrence in the source code is used.
 
-    DBOUT RegExp: --% WTPLSQL SET DBOUT "[[:alnum:]._$#]+" %--
+    RegExp: --% WTPLSQL SET DBOUT "[[:alnum:]._$#]+" %--
 
-    DBOUT Example: --% WTPLSQL SET DBOUT "SCHEMA.TEST_ME" %--
+    Example: --% WTPLSQL SET DBOUT "SCHEMA.TEST_ME" %--
 
-    Ignore RegExp: --%WTPLSQL_(begin|end)_ignore_lines%--
+"Ignore" annotations are used to exclude source code lines from the code coverage data.
 
-    Ignore Example: --%WTPLSQL_begin_ignore_lines%--
+    RegExp: --%WTPLSQL_(begin|end)_ignore_lines%--
+
+    Example: --%WTPLSQL_begin_ignore_lines%--
 
 DBMS_PROFILER is unable to capture the execution of some types of PL/SQL source.  A table of source code text is maintained to remove these lines from the code coverage counts.
 
@@ -37,8 +39,11 @@ DBMS_PROFILER is unable to capture the execution of some types of PL/SQL source.
 wtPLSQL will locate and execute all Test Runner packages in a schema.  This is done by finding all packages with a WTPLSQL_RUN procedure that has no parameters.  There is no requirement to pre-define the Test Runners in a schema.
 
 ## Test Result Capture and Reporting
-* Database Query
-* DBMS_OUTPUT
+Reporting of the assertion test results is not a included with the execution of the Test Runner(s).  A separate call to a Reporting Package must be executed to display the assertion test results.  This allows the following choices during test execution:
+* **Run the WT_TEXT_REPORT.DBMS_OUT Report** - This is the default Reporting Package to report test results using DBMS_OUTPUT.  Several parameter options are available to change level of detail and report sequencing.
+* **Run an Add-On Reporting Package** - Bespoke reporting packages can be created or downloaded to provide for the exact requirements of test result reporting.
+* **Copy Test Results** - Create or download bespoke storage and reporting systems that copy the test result data from the WTPLSQL database tables for more complex test result reporting.
+* **No Action** - Test results remain in the WTPLSQL database tables until they are automatically deleted.
 
 ## Stand Alone Assertion Execution
 In utPLSQL V2, executing an assertion outside of the test execution procedure produced an error message.  wtPLSQL allows a single assertion can be executed outside of the WTPLSQL.test_run procedure.  The results of the assertion will be output to DBMS_OUTPUT.  The result is the same when executing a WTPLSQL_RUN procedure in a Test Runner package.
@@ -57,4 +62,6 @@ In utPLSQL V2, a very sophisticated set of installation scripts are available.  
 In utPLSQL V2, an extensive amount of source code is dedicated to the detection and adaptation of previous releases of Oracle, as far back as Oracle database version 6.  In wtPLSQL, the minimum edition of the oldest available Oracle database version will be required. Currently, Oracle XE 11gR2 is the minimum edition of the oldest available Oracle database version. Any testing of features in Oracle database releases beyond Oracle 11g XE will be included in Oracle edition and database version specific "options".
 
 ## Operation Overview
-When the WTPLSQL.test_run procedure is called, a Test Runner package name is passed in as a parameter.  The "WTPLSQL_RUN" procedure in the Test Runner is called after the DBOUT and IGNORED_LINES are determined.  An exception handler is used in the WTPLSQL package to catch any exceptions raised from a Test Runner Package.  Results from assertions are immediately stored in a Nested Table in the WTPLSQL package.  After the Test Runner completes execution, the results are transfered into temporary tables.  Additionaly, the WTPLSQL.test_all procedure will locate all Test Runner packages (containing the WTPLSQL_RUN procedure) and execute them with the WTPLSQL.test_run procedure.
+When the WTPLSQL.test_run procedure is called, a Test Runner package name is passed in as a parameter.  The "WTPLSQL_RUN" procedure in the Test Runner is called.  An exception handler is used in the WTPLSQL package to catch any exceptions raised from a Test Runner Package.  Results from assertions are immediately stored in a Nested Table in the WTPLSQL package.  After the Test Runner completes execution, the results are transferred into database tables.
+
+The WTPLSQL.test_all procedure will locate all Test Runner packages (containing the WTPLSQL_RUN procedure) and execute them using the WTPLSQL.test_run procedure.
