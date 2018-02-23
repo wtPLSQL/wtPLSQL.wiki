@@ -27,7 +27,7 @@ A logical grouping of assertions to run happy path, decision tree, boundary cond
 The database state or setup needed to run a test. Also known as a test context or test fixture.
 
 ### Test Runner
-A PL/SQL package that runs test cases.  It always contains a WTPLSQL.TEST_RUN procedure.  It may contain DBOUT annotations and/or "exclude source lines" annotations.
+A PL/SQL package that runs test cases.  It always contains a call to the WTPLSQL.TEST_RUN procedure.  It may contain DBOUT annotations and/or "exclude source lines" annotations.
 
 ***
 # Oracle Database
