@@ -20,7 +20,7 @@
 * Use conditional compilation select directive "WTPLSQL_ENABLE" in the Oracle database initialization parameter "PLSQL_CCFLAGS" to enable and disable embedded test code in all PACKAGE BODYs.
    * "WTPLSQL_ENABLE:TRUE" will enable test code.
    * "WTPLSQL_ENABLE:FALSE" will disable test code.
-* Use consistent embedded test code being markers and end markers. These examples will setup conditional compiling and annotate lines of code to be excluded from code coverage calculations.
+* Use consistent begin and end test code markers for embedded tests. These examples will setup conditional compiling and annotate lines of code to be excluded from code coverage calculations.
    * `$IF $$WTPLSQL_SELFTEST  ------%WTPLSQL_begin_ignore_lines%------`
    * `$THEN`
    * ` ... `
