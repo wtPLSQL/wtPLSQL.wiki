@@ -21,7 +21,7 @@
    * "WTPLSQL_ENABLE:TRUE" will enable test code.
    * "WTPLSQL_ENABLE:FALSE" will disable test code.
 * Use consistent begin and end test code markers for embedded tests. These examples will setup conditional compiling and annotate lines of code to be excluded from code coverage calculations.
-   * `$IF $$WTPLSQL_ENABLE  ------%WTPLSQL_begin_ignore_lines%------`
+   * `$IF $$WTPLSQL_ENABLE  -------%WTPLSQL_begin_ignore_lines%-------`
    * `$THEN`
    * ` ... `
    * `$END  ----------------%WTPLSQL_end_ignore_lines%----------------`
