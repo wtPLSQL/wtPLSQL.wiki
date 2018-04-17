@@ -34,7 +34,7 @@ The Database Object Under Test, or DBOUT, is a database object that is the targe
 
     Example: --%WTPLSQL_begin_ignore_lines%--
 
-DBMS_PROFILER is unable to capture the execution of some types of PL/SQL source.  A table of source code text is maintained to remove these lines from the code coverage counts.
+Occasionally, DBMS_PROFILER does not capture the execution of some PL/SQL source.  Examples PL/SQL source that are reported incorrectly include "end if", "select", and "return".  Use the "Ignore" annotations to remove these lines of PL/SQL from code coverage metrics.
 
 ## Built-in Schema-wide Testing
 wtPLSQL will locate and execute all Test Runner packages in a schema.  This is done by finding all packages with a WTPLSQL_RUN procedure that has no parameters.  There is no requirement to pre-define the Test Runners in a schema.
