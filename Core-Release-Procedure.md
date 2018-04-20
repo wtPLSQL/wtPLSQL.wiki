@@ -9,14 +9,10 @@
 * Confirm upgrade works
 * Recheck test_all.sql against test_allO.LST
 * Review README.txt
-* Generate DB Docs
-   * `alter session set PLSQL_CCFLAGS = 'WTPLSQL_SELFTEST:FALSE';`
-   * `execute DBMS_UTILITY.compile_schema(USER, TRUE);`
-   * Oracle SQL Developer: Connections --> Right Click on Schema --> Generate DB Doc...
-      * SEQUENCE
-      * TABLE
-      * PACKAGE
-      * PACKAGE BODY
+* Generate DB Docs (SQL*Developer)
+   * Connections --> Right Click on Schema --> Generate DB Doc...
+   * Set Output Directory
+   * Selected Columns: SEQUENCE, TABLE, PACKAGE, PACKAGE BODY
 * Review wiki and update Compatibility
 * Review "docs" folder
 
