@@ -8,13 +8,17 @@
 * Confirm downgrade works
 * Confirm upgrade works
 * Recheck test_all.sql against test_allO.LST
-* Generate DB Docs
-   * `alter system set PLSQL_CCFLAGS = 'WTPLSQL_SELFTEST:FALSE';`
-   * `execute DBMS_UTIL.compile(USER);`
-   * Oracle SQL Developer: Connections --> Right Click on Schema --> Generate DB Doc...
 * Review README.txt
-* Review "docs" folder
+* Generate DB Docs
+   * `alter session set PLSQL_CCFLAGS = 'WTPLSQL_SELFTEST:FALSE';`
+   * `execute DBMS_UTILITY.compile_schema(USER, TRUE);`
+   * Oracle SQL Developer: Connections --> Right Click on Schema --> Generate DB Doc...
+      * SEQUENCE
+      * TABLE
+      * PACKAGE
+      * PACKAGE BODY
 * Review wiki and update Compatibility
+* Review "docs" folder
 
 ## Release Procedure
 
