@@ -11,7 +11,7 @@
 * Generate DB Docs
 * Review README.txt
 * Review "docs" folder
-* Review wiki
+* Review wiki and update Compatibility
 
 ## Release Procedure
 
