@@ -20,3 +20,4 @@
 ### Do some Git Stuff Here
 
 ### Update WT_VERSION Table
+After each release, update the version data in WT_VERSION.tab to the next major release.
