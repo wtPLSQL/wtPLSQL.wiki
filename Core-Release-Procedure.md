@@ -16,11 +16,9 @@
 * Review wiki and update Compatibility
 * Review "docs" folder
 
-## Release Procedure
+### Release
+* [GitHub Help Creating Releases](https://help.github.com/articles/creating-releases/)
 
-### Confirm Pre-Release CheckList Complete
-
-### Do some Git Stuff Here
-
-### Update WT_VERSION Table
-After each release, update the version data in WT_VERSION.tab to the next major release.
+### Post-Release Tasks
+* Update WT_VERSION Table - After each release, update the version data in WT_VERSION.tab to the next major release.
+* Update Projects
