@@ -30,21 +30,21 @@ JUnit testing is OO (Object Oriented programming) based. Encapsulation is a core
 
 The principle of "store and share" is the opposite of data encapsulation. As a result, there are several differences in testing methodologies between relational databases and Object Oriented.
 
-# Testing Persistence of Data
+### Testing Persistence of Data
 * Object Oriented - Use fakes or mocks to avoid any data persistence.
 * Relational Database - Testing of data persistence is fundamental.
 
-# Isolation of Tests
+### Isolation of Tests
 * Object Oriented - Use fakes or mocks to avoid any "integration" testing.
 * Relational Database - Isolating PL/SQL code from database CRUD (Create, Retrieve, Update, Delete) defeats the purpose of most PL/SQL testing.
 
-# Test Transience
+### Test Transience
 * Object Oriented - Return object to original state.
-* Relational Database - Integrity constraints on complex persisted data and/or complex data operations prevent simple test transience.
+* Relational Database - Integrity constraints on complex persisted data and/or complex data operations make simple test transience more difficult. An alternative is to add new data during each test and/or reset the database to a known test data set before testing.
 
-# Non-Sequenced Testing
+### Non-Sequenced Testing
 * Object Oriented - All unit tests should be able to run in any order.
-* Relational Database - Integrity constraints on complex persisted data and/or complex data operations require test sequencing.
+* Relational Database - Testing with integrity constraints on complex persisted data and/or complex data operations can be simpler with test sequencing.
 
-# Test Driven Development (TDD/RSpec)
+### Test Driven Development (TDD/RSpec)
 Some discussion on [Test Driven Development](https://github.com/DDieterich/wtPLSQL/wiki/About#test-driven-development)
