@@ -45,3 +45,6 @@ The principle of "store and share" is the opposite of data encapsulation. As a r
 # Non-Sequenced Testing
 * Object Oriented - All unit tests should be able to run in any order.
 * Relational Database - Integrity constraints on complex persisted data and/or complex data operations require test sequencing.
+
+# Test Driven Development (TDD/RSpec)
+Some discussion on [Test Driven Development](https://github.com/DDieterich/wtPLSQL/wiki/About#test-driven-development)
