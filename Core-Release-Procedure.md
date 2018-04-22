@@ -1,28 +1,30 @@
 ### Pre-Release Checklist
-* Review installation
+Use minimum environment for install/upgrade/downgrade testing (OracleXE 11g)
+* Review installation ("src" folder)
    * Confirm test_all.sql results
    * Set test_allO.LST
    * Confirm uninstall.sql
    * set uninstallO.LST
    * Confirm install.sql
    * Set installO.LST
-* Review upgrade/downgrade
+* Review upgrade/downgrade ("src" folder)
    * Review file changes (get diff --name-only V1.0.0)
    * Review and confirm downgrade works
    * Recheck test_all.sql against previous test_allO.LST
    * Review and confirm upgrade works
    * Recheck test_all.sql against current test_allO.LST
-* Review README.txt
-* Zip the "src" directory and put in "releases" directory
+* Review README.txt and RELEASE_NOTES.txt ("src" folder)
 * Review "docs" folder
 * Generate DB Docs (SQL*Developer)
    * Connections --> Right Click on Schema --> Generate DB Doc...
    * Set Output Directory
    * Selected Columns: SEQUENCE, TABLE, PACKAGE, PACKAGE BODY
-* Review wiki and update Compatibility
+* Review wiki and update Compatibility page
 
 ### Release
 [GitHub Help Creating Releases](https://help.github.com/articles/creating-releases/)
+* Zip the "src" directory and put in "releases" directory
+* Commit/Push
 * Go to [Releases](https://github.com/DDieterich/wtPLSQL/releases)
 * Draft a new release
 * Enter version number
