@@ -17,9 +17,9 @@ The "ut3" project ["follows industry standards and best patterns of modern Unit 
 The "wt" project avoids "unit testing" by adopting practices for ["white box testing"](https://github.com/DDieterich/wtPLSQL/wiki/About#white-box-testing).
 
 ## Customization
-The "wt" project is centered on one platform with a very simple implementation. It is easier to customize smaller, simpler systems.
-
 The "ut3" project incorporates a wide variety of technologies and platforms. It also has a large and diverse set of capabilities that will reduce the need for customization.
+
+The "wt" project is centered on one platform with a very simple implementation. It is easier to customize smaller, simpler systems.
 
 ## Testing Methodologies
 There is a longer discussion about unit testing methodologies in the [About Page](https://github.com/DDieterich/wtPLSQL/wiki/About#unit-testing).
@@ -28,7 +28,9 @@ Fundamentally, the Oracle database is a relational database. The relational data
 
 JUnit testing is OO (Object Oriented programming) based. Encapsulation is a core part of OO. Data sharing is done through APIs (Application Programmatic Interfaces), i.e. no fundamental data persistence.
 
-The principle of "store and share" is the opposite of data encapsulation. As a result, there are several differences in testing methodologies between relational databases and Object Oriented.
+The principle of "store and share" is the opposite of data encapsulation. As a result, OO testing approaches are inappropriate for relational databases.
+
+Here are several differences in testing methodologies between relational databases and Object Oriented.
 
 ### Testing Persistence of Data
 * Object Oriented - Use fakes or mocks to avoid any data persistence.
@@ -47,4 +49,8 @@ The principle of "store and share" is the opposite of data encapsulation. As a r
 * Relational Database - Testing with integrity constraints on complex persisted data and/or complex data operations can be simpler with test sequencing.
 
 ### Test Driven Development (TDD/RSpec)
-Some discussion on [Test Driven Development](https://github.com/DDieterich/wtPLSQL/wiki/About#test-driven-development)
+TDD places no value on 100% code coverage. TDD typically avoids testing the error handling and/or error recovery (sad path testing) during development.
+
+White box testing is centered on 100% code coverage. "Happy path" and "sad path" testing are usually required to achieve 100% code coverage.
+
+Here is more discussion on [Test Driven Development](https://github.com/DDieterich/wtPLSQL/wiki/About#test-driven-development)
