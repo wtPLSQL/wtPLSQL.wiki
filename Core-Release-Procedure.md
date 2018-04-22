@@ -15,9 +15,17 @@
    * Selected Columns: SEQUENCE, TABLE, PACKAGE, PACKAGE BODY
 * Review wiki and update Compatibility
 * Review "docs" folder
+* Zip the "src" directory
 
 ### Release
-* [GitHub Help Creating Releases](https://help.github.com/articles/creating-releases/)
+[GitHub Help Creating Releases](https://help.github.com/articles/creating-releases/)
+* Go to [Releases](https://github.com/DDieterich/wtPLSQL/releases)
+* Draft a new release
+* Enter version number
+* Select a branch (Master)
+* Enter a title and description
+* Drag and drop the Zip file of "src"
+* Publish release
 
 ### Post-Release Tasks
 * Update WT_VERSION Table - After each release, update the version data in WT_VERSION.tab to the next major release.
