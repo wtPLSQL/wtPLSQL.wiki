@@ -5,8 +5,9 @@
 * set uninstallO.LST
 * Confirm install.sql
 * Set installO.LST
-* Confirm downgrade works
-* Confirm upgrade works
+* Review file changes (get diff --name-only V1.0.0)
+* Review and confirm downgrade works
+* Review and confirm upgrade works
 * Recheck test_all.sql against test_allO.LST
 * Review README.txt
 * Generate DB Docs (SQL*Developer)
@@ -30,3 +31,4 @@
 ### Post-Release Tasks
 * Update WT_VERSION Table - After each release, update the version data in WT_VERSION.tab to the next major release.
 * Update Projects
+* Create new branch (git checkout -b V1.0.0 1.0.0)
