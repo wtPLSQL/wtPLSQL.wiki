@@ -1,6 +1,5 @@
-## For wtPLSQL Participants
 
-The [[Release Procedures|Core-Release-Procedures]] are helpful to prepare for core and add-on releases.
+The [[Release Procedures|Release-Procedures-Core]] are helpful to prepare for core and add-on releases.
 
 The [[Options page|Options]] includes a list of add-ons to wtPLSQL.
 
