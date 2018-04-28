@@ -1,4 +1,4 @@
-## Help for Participants
+## wtPLSQL Participant Guides
 
 The [[Release Procedures|Core-Release-Procedures]] are helpful to prepare for core and add-on releases.
 
