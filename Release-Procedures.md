@@ -1,3 +1,3 @@
 
-[[Core Release Procedure page|Core Release Procedure]].
+[[Release procedures for "core"|Release-Procedures-Core]].
 
