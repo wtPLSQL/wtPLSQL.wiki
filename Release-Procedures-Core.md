@@ -8,7 +8,9 @@ Use minimum environment for install/upgrade/downgrade testing (OracleXE 11g)
    * Confirm install.sql
    * Set installO.LST
 * Review upgrade/downgrade ("src" folder)
-   * Review file changes (get diff --name-only V1.0.0)
+   * Review file changes
+      * git diff --name-only V1.0.0
+      * https://github.com/DDieterich/wtPLSQL/compare/V1.0.0...master
    * Review and confirm downgrade works
    * Recheck test_all.sql against previous test_allO.LST
    * Review and confirm upgrade works
