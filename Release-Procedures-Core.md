@@ -16,8 +16,11 @@ Use minimum environment for install/upgrade/downgrade testing (OracleXE 11g)
    * Review and confirm upgrade works
    * Recheck test_all.sql against current test_allO.LST
 * Review README.txt and RELEASE_NOTES.txt ("src" folder)
-* Review "docs" folder
-* Update ER Diagram (SQL*Developer)
+* Update Documentation
+   * Review Markdown files in "docs" and "docs/demo" folder
+   * Run "md-to-htm.bat" in "docs" and "docs/demo" folder
+* Update Call_Tree_Diagrams
+* Update ER Diagram (SQL*Developer) in "docs/core" folder
    * File --> Data Modeler --> Import --> Data Dictionary
    * wtp@XE, Next
    * WTP, Next
@@ -30,7 +33,7 @@ Use minimum environment for install/upgrade/downgrade testing (OracleXE 11g)
    * Move Tables until all feet point down
    * File --> Data Modeler --> Print Diagram --> To PDF File
    * wtPLSQL/docs/core/ER_Diagrams.pdf, Save
-* Generate DB Docs (SQL*Developer)
+* Generate DB Docs (SQL*Developer) in "docs/core" folder
    * (Delete all files in wtPLSQL/docs/core/DBDocs)
    * Connections --> Right Click on Schema --> Generate DB Doc...
    * Set Output Directory wtPLSQL/docs/core/DBDocs
