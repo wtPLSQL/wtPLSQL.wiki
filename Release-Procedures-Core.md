@@ -1,14 +1,20 @@
 ### Pre-Release Checklist
-Use minimum environment for install/upgrade/downgrade testing (OracleXE 11g)
-* Review installation ("src" folder)
+Use minimum environment for testing (OracleXE 11g)
+* Update RELEASE_NOTES.txt Notes ("/src/core" folder)
+   * Review file changes
+      * git diff --name-only V1.0.0
+      * https://github.com/DDieterich/wtPLSQL/compare/V1.0.0...master
+   * Capture changes needed for upgrade script
+* Review installation ("src/core" folder)
    * Confirm test_all.sql results
    * Set test_allO.LST
    * Confirm uninstall.sql
    * set uninstallO.LST
    * Confirm install.sql
    * Set installO.LST
-* Review upgrade/downgrade ("src" folder)
-   * Review file changes
+* Confirm [Demo Release](Release-Procedures-Demo)
+* Create upgrade ("src/core/upgrade/V?.?.?_to_Current" folder)
+   * Review file changes from RELEASE_NOTES.txt
       * git diff --name-only V1.0.0
       * https://github.com/DDieterich/wtPLSQL/compare/V1.0.0...master
    * Review and confirm downgrade works
