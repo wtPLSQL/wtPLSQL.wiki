@@ -13,15 +13,17 @@ Use minimum environment for testing (OracleXE 11g)
    * Confirm install.sql
    * Set installO.LST
 * Confirm [Demo Release](Release-Procedures-Demo)
-* Create upgrade ("src/core/upgrade/V?.?.?_to_Current" folder)
+* Upgrade ("src/core/upgrade/V?.?.?_to_Current" folder)
    * Review file changes from RELEASE_NOTES.txt
-      * git diff --name-only V1.0.0
-      * https://github.com/DDieterich/wtPLSQL/compare/V1.0.0...master
-   * Review and confirm downgrade works
-   * Recheck test_all.sql against previous test_allO.LST
-   * Review and confirm upgrade works
-   * Recheck test_all.sql against current test_allO.LST
-* Review README.txt and RELEASE_NOTES.txt ("src" folder)
+   * Create upgrade scripts
+   * Uninstall current release (including Demo)
+   * Install previous release
+   * Check previous release test_all.sql
+   * Run upgrade
+   * Check current release test_all.sql
+   * Install and confirm demo
+* Repeat for Downgrade ("src/core/downgrade/Current_to_V?.?.?" folder)
+* Review README.txt ("src/core" folder)
 * Update Documentation
    * Review Markdown files in "docs" and "docs/demo" folder
    * Run "md-to-htm.bat" in "docs" and "docs/demo" folder
