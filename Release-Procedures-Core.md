@@ -23,7 +23,10 @@ Use minimum environment for testing (OracleXE 11g)
    * Check current release test_all.sql
    * Install and confirm demo
 * Repeat for Downgrade ("src/core/downgrade/Current_to_V?.?.?" folder)
-* Review README.txt ("src/core" folder)
+* Review README.txt
+   * "src/core" folder
+   * "src/core/upgrade/V?.?.?_to_Current" folder
+   * "src/core/downgrade/Current_to_V?.?.?" folder
 * Update Documentation
    * Review Markdown files in "docs" and "docs/demo" folder
    * Run "md-to-htm.bat" in "docs" and "docs/demo" folder
@@ -47,20 +50,19 @@ Use minimum environment for testing (OracleXE 11g)
    * Set Output Directory wtPLSQL/docs/core/DBDocs
    * Selected Columns: SEQUENCE, TABLE, PACKAGE, PACKAGE BODY
 * Review wiki and update Compatibility page
+* Review installation procedure on [Release Page](http://github.com/DDieterich/wtPLSQL/releases)
 
 ### Release
 [GitHub Help Creating Releases](https://help.github.com/articles/creating-releases/)
-* Zip the "src" directory and put in "releases" directory
 * Commit/Push
 * Go to [Releases](https://github.com/DDieterich/wtPLSQL/releases)
 * Draft a new release
 * Enter version number
 * Select a branch (Master)
 * Enter a title and description
-* Drag and drop the Zip file of "src"
 * Publish release
 
 ### Post-Release Tasks
 * Update WT_VERSION Table - After each release, update the version data in WT_VERSION.tab to the next major release.
 * Update Projects
-* Create new branch (git checkout -b V1.0.0 1.0.0)
+* Create new branch for the current release (git checkout -b V1.0.0 1.0.0)
