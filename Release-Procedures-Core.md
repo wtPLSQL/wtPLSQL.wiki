@@ -48,7 +48,7 @@ Use minimum environment for testing (OracleXE 11g)
    * (Delete all files in wtPLSQL/docs/core/DBDocs)
    * Connections --> Right Click on Schema --> Generate DB Doc...
    * Set Output Directory wtPLSQL/docs/core/DBDocs
-   * Selected Columns: TABLE, PACKAGE, PACKAGE BODY, SEQUENCE, TRIGGER
+   * Selected Columns: TABLE, PACKAGE, PACKAGE BODY, SEQUENCE
 * Review wiki and update Compatibility page
 * Review installation procedure on [Release Page](http://github.com/DDieterich/wtPLSQL/releases)
 
