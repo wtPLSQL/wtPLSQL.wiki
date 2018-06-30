@@ -28,8 +28,8 @@ Use minimum environment for testing (OracleXE 11g)
    * "src/core/upgrade/V?.?.?_to_Current" folder
    * "src/core/downgrade/Current_to_V?.?.?" folder
 * Update Documentation
-   * Review Markdown files in "docs" and "docs/demo" folder
-   * Run "md-to-htm.bat" in "docs" and "docs/demo" folder
+   * Review Markdown files in "docs" and "docs" folder
+   * Run "md-to-htm.bat" in "docs" and "docs" folder
 * Update Call_Tree_Diagrams
 * Update ER Diagram (SQL*Developer) in "docs/core" folder
    * File --> Data Modeler --> Import --> Data Dictionary
