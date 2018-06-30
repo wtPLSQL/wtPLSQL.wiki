@@ -63,6 +63,12 @@ Use minimum environment for testing (OracleXE 11g)
 * Publish release
 
 ### Post-Release Tasks
-* Update WT_VERSION Table - After each release, update the version data in WT_VERSION.tab to the next major release.
+* Update src/core/wt_version.tab - After each release, update the version data in WT_VERSION.tab to the next major release.
+* Update "src/core/upgrade"
+   * Update "current" version in folder name.
+   * Create new "current" folder.
+* Update "src/core/downgrade"
+   * Update "current" version in folder name.
+   * Create new "current" folder.
 * Update Projects
 * Create new branch for the current release (git checkout -b V1.0.0 1.0.0)
