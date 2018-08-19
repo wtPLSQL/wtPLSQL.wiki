@@ -22,11 +22,11 @@ Use minimum environment for testing (OracleXE 11g)
    * Run upgrade
    * Check current release test_all.sql
    * Install and confirm demo
-* Repeat for Downgrade ("src/core/downgrade/Current_to_V?.?.?" folder)
+* Repeat for Downgrade ("src/core/downgrade/Current_to_V1.1.0" folder)
 * Review README.txt
    * "src/core" folder
-   * "src/core/upgrade/V?.?.?_to_Current" folder
-   * "src/core/downgrade/Current_to_V?.?.?" folder
+   * "src/core/upgrade/V1.1.0_to_Current" folder
+   * "src/core/downgrade/Current_to_V1.1.0" folder
 * Update Documentation
    * Review Markdown files in "docs" and "docs" folder
    * Run "md-to-htm.bat" in "docs" and "docs" folder
@@ -65,11 +65,11 @@ Use minimum environment for testing (OracleXE 11g)
 ### Post-Release Tasks
 * Update src/core/wt_version.tab - After each release, update the version data in WT_VERSION.tab to the next major release.
 * Update "src/core/upgrade"
-   * Update "current" version in folder name.
-   * Create new "current" folder.
+   * Rename "V1.1.0_to_Current" folder to "V1.1.0_to_V1.2.0".
+   * Create new "Current" folder.
 * Update "src/core/downgrade"
-   * Update "current" version in folder name.
-   * Create new "current" folder.
+   * Rename "Current_to_V1.1.0" folder to "V1.2.0_to_V1.1.0".
+   * Create new "Current" folder.
 * Update Projects
 * Create new branch for the current release (??? fetch; git checkout -b V1.2.0 1.2.0; push).
 * Update version numbers in this wiki page.
