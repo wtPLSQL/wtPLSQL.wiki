@@ -71,5 +71,5 @@ Use minimum environment for testing (OracleXE 11g)
    * Rename "Current_to_V1.1.0" folder to "V1.2.0_to_V1.1.0".
    * Create new "Current" folder.
 * Update Projects
-* Create new branch for the current release (fetch; git branch 1.2.0 V1.2.0; push).
+* Create new branch for the current release (fetch; git branch V1.2.0 1.2.0; push).
 * Update version numbers in this wiki page.
