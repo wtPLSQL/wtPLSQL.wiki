@@ -2,7 +2,7 @@
 Use minimum environment for testing (OracleXE 11g)
 * Update RELEASE_NOTES.txt Notes ("/src/core" folder)
    * Review file changes
-      * git diff --name-only V1.0.0
+      * git diff --name-only V1.1.0
       * https://github.com/DDieterich/wtPLSQL/compare/V1.1.0...master
    * Capture changes needed for upgrade script
 * Review installation ("src/core" folder)
@@ -13,7 +13,7 @@ Use minimum environment for testing (OracleXE 11g)
    * Confirm install.sql
    * Set installO.LST
 * Confirm [Demo Release](Release-Procedures-Demo)
-* Upgrade ("src/core/upgrade/V?.?.?_to_Current" folder)
+* Upgrade ("src/core/upgrade/V1.1.0_to_Current" folder)
    * Review file changes from RELEASE_NOTES.txt
    * Create upgrade scripts
    * Uninstall current release (including Demo)
@@ -71,4 +71,5 @@ Use minimum environment for testing (OracleXE 11g)
    * Update "current" version in folder name.
    * Create new "current" folder.
 * Update Projects
-* Create new branch for the current release (git checkout -b V1.0.0 1.0.0)
+* Create new branch for the current release (??? fetch; git checkout -b V1.2.0 1.2.0; push).
+* Update version numbers in this wiki page.
