@@ -23,8 +23,6 @@ Un-released updates of the "wtPLSQL.org" website are included in the "docs" dire
 
 The [[Compatibility page|Compatibility]] includes which versions of Oracle are compatible with the current release of wtPLSQL.  It includes notes about compatibility testing and/or reasoning.
 
-For project information, see the [wtPLSQL wiki](https://github.com/DDieterich/wtPLSQL/wiki).  Documentation on procedures and compatibility are included in the wiki.  The wiki includes information for all releases of wtPLSQL. Any updates are immediately displayed.
-
 
 ***
 
