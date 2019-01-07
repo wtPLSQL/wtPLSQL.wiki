@@ -73,3 +73,11 @@ Use minimum environment for testing (OracleXE 11g)
 * Update Projects
 * Create new branch for the current release (fetch; git branch 1.2.0 V1.2.0; push).
 * Update version numbers in this wiki page.
+
+### DB Docs Notes
+* Tables
+* Indexes
+* Triggers
+* Packages
+* Package Bodies
+* Procedures
