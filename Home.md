@@ -27,7 +27,7 @@ The [[Compatibility page|Compatibility]] includes which versions of Oracle are c
 ### Issues
 
 * [Issues Summary](Z-Issues-Summary)
-* [Status-Descriptions](Z-Status-Descriptions)
+* [New Issue Template](Z-Issue-Template)
 
 ***
 
