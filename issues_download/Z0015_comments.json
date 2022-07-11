@@ -1,0 +1,46 @@
+[
+  {
+    "url": "https://api.github.com/repos/wtPLSQL/wtPLSQL/issues/comments/495435403",
+    "html_url": "https://github.com/wtPLSQL/wtPLSQL/issues/15#issuecomment-495435403",
+    "issue_url": "https://api.github.com/repos/wtPLSQL/wtPLSQL/issues/15",
+    "id": 495435403,
+    "node_id": "MDEyOklzc3VlQ29tbWVudDQ5NTQzNTQwMw==",
+    "user": {
+      "login": "DDieterich",
+      "id": 12377020,
+      "node_id": "MDQ6VXNlcjEyMzc3MDIw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12377020?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/DDieterich",
+      "html_url": "https://github.com/DDieterich",
+      "followers_url": "https://api.github.com/users/DDieterich/followers",
+      "following_url": "https://api.github.com/users/DDieterich/following{/other_user}",
+      "gists_url": "https://api.github.com/users/DDieterich/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/DDieterich/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/DDieterich/subscriptions",
+      "organizations_url": "https://api.github.com/users/DDieterich/orgs",
+      "repos_url": "https://api.github.com/users/DDieterich/repos",
+      "events_url": "https://api.github.com/users/DDieterich/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/DDieterich/received_events",
+      "type": "User",
+      "site_admin": false
+    },
+    "created_at": "2019-05-24T01:00:18Z",
+    "updated_at": "2019-05-24T01:00:18Z",
+    "author_association": "MEMBER",
+    "body": "* Per JUnit XML, the pass/fail results are measured at the test case level, not the assertion level.\r\n    * Implemented in CORE_DATA.G_TCASES_AA array in JUNIT_CORE_REPORT Package.\r\n    * Implemented in TEST_CASE_RUNS in JUNIT_PERSIST_REPORT procedure.\r\n* Remove non-DBOUT stats from WT_TEST_RUN_STATS\r\n    * Removed WT_TEST_RUN_STATS table\r\n    * Added WT_TEST_RUNS table with stats, but no DBOUT stats\r\n* Change WT_TEST_RUN_STATS to WT_DBOUT_STATS\r\n    * DBOUT stats implemented in WT_DBOUT_RUNS\r\n* Any test results with no TESTCASE defined to into a DEFAULT TEST CASE testcase.\r\n    * Implemented in CORE_DATA package as \r\n`nvl(in_testcase, substr(g_run_rec.test_runner_owner || '.' || g_run_rec.test_runner_name, 1, 128));`\r\n* All test results are stored by testcase.\r\n    * Implemented in CORE_DATA package as TCASES_AA array\r\n    * Implemented in WT_TESTCASE_RUNS table in persist add-on",
+    "reactions": {
+      "url": "https://api.github.com/repos/wtPLSQL/wtPLSQL/issues/comments/495435403/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "performed_via_github_app": null
+  }
+]

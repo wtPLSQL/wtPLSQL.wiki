@@ -1,0 +1,3 @@
+[submodule "WikiBasedIssues"]
+	path = WikiBasedIssues
+	url = https://github.com/DDieterich/WikiBasedIssues.git
