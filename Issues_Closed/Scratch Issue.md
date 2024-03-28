@@ -1,6 +1,5 @@
-Issue     | Scratch Issue
+Attribute | Value
 ----------|----------
-Status    | closed
 Assigned  | 
 Milestone | Scope and Planning
 Est Hrs   | 
