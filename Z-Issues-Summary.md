@@ -6,9 +6,8 @@
 **Total Statuses:** 48
 
 ## Assignments
-* **DDIETERICH, DIETERICHELIZABETH, DMSTEX-DUANE** - 1
-* **DDIETERICH** - 11
-* **(null A)** - 36
+* **DDIETERICH** - 14
+* **(null A)** - 34
 
 **Total Assignments:** 48
 
@@ -38,9 +37,9 @@
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
-[Z0048.md](Z0048) | (null A)       | (null M)  | 0E  | 0P  | (null L)  | Convert to ODBCapture
-[Z0045.md](Z0045) | (null A)       | (null M)  | 0E  | 0P  | (null L)  | Complete Unit Testing
-[Z0044.md](Z0044) | (null A)       | (null M)  | 0E  | 0P  | (null L)  | Updates from Recent Work, Fix Duration Problem
+[Z0048.md](Z0048) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Convert to ODBCapture
+[Z0045.md](Z0045) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Complete Unit Testing
+[Z0044.md](Z0044) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Updates from Recent Work, Fix Duration Problem
 [Z0035.md](Z0035) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Multiple Installation Testing
 [Z0034.md](Z0034) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Setup Build Server
 [Z0021.md](Z0021) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Build Summaries and Reports for GitHub
@@ -53,7 +52,7 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
-[Z0043.md](Z0043) | DDIETERICH, DIETERICHELIZABETH, DMSTEX-DUANE| (null M)  | 0E  | 0P  | (null L)  | wtPLSQL Updates
+[Z0043.md](Z0043) | (null A)       | (null M)  | 0E  | 0P  | (null L)  | wtPLSQL Updates
 [Z0041.md](Z0041) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | ENHANCEMENT| utplsql to wtplsql converter
 [Z0040.md](Z0040) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | ENHANCEMENT| Add-on to Persist Test Results
 [Z0039.md](Z0039) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | ENHANCEMENT| Remove Test Result Persistence from Core
