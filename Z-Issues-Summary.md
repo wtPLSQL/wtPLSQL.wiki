@@ -1,23 +1,22 @@
 ## Statuses
-* **[OPEN](Z-Issues-Summary#OPEN-issues)** - 8
+* **[OPEN](Z-Issues-Summary#OPEN-issues)** - 9
 * **[CLOSED](Z-Issues-Summary#CLOSED-issues)** - 20
-* **[BACKLOG](Z-Issues-Summary#BACKLOG-issues)** - 20
+* **[BACKLOG](Z-Issues-Summary#BACKLOG-issues)** - 19
 
 **Total Statuses:** 48
 
 ## Assignments
-* **DDIETERICH** - 14
-* **(null A)** - 34
+* **DDIETERICH** - 15
+* **(null A)** - 33
 
 **Total Assignments:** 48
 
 ## Milestones
 * **V1.2 HOOKS AND GUI** - 26
-* **USER HELP** - 1
 * **SCOPE AND PLANNING** - 2
 * **GUI** - 1
 * **FUTURE** - 13
-* **(null M)** - 5
+* **(null M)** - 6
 
 **Total Milestones:** 48
 
@@ -38,6 +37,7 @@
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
 [Z0048.md](Z0048) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Convert to ODBCapture
+[Z0046.md](Z0046) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Add New Tests from New utPLSQL V3
 [Z0045.md](Z0045) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Complete Unit Testing
 [Z0044.md](Z0044) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Updates from Recent Work, Fix Duration Problem
 [Z0035.md](Z0035) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Multiple Installation Testing
@@ -46,7 +46,7 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 [Z0020.md](Z0020) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Mark Branches with OK/FAIL
 [Z0010.md](Z0010) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Multi-Platform Testing of wtPLSQL
 
-**Total OPEN Issues:** 8
+**Total OPEN Issues:** 9
 
 ## CLOSED Issues
 
@@ -82,8 +82,7 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
-[Z0047.md](Z0047) | (null A)       | USER HELP | 0E  | 0P  | (null L)  | Video Introduction
-[Z0046.md](Z0046) | (null A)       | FUTURE    | 0E  | 0P  | (null L)  | Add New Tests from New utPLSQL V3
+[Z0047.md](Z0047) | (null A)       | FUTURE    | 0E  | 0P  | (null L)  | Video Introduction
 [Z0042.md](Z0042) | (null A)       | GUI       | 0E  | 0P  | ENHANCEMENT| GUI Based Add-on Manager
 [Z0037.md](Z0037) | (null A)       | (null M)  | 0E  | 0P  | ENHANCEMENT| Oracle Database JVM
 [Z0036.md](Z0036) | (null A)       | FUTURE    | 0E  | 0P  | ENHANCEMENT| Oracle Database Multilingual Engine
@@ -92,10 +91,10 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 [Z0024.md](Z0024) | (null A)       | FUTURE    | 0E  | 0P  | V2 COMPATIBLE| utPLSQL V2 Compatible DBMS_OUTPUT Reporting
 [Z0023.md](Z0023) | (null A)       | FUTURE    | 0E  | 0P  | V2 COMPATIBLE| utPLSQL V2 Compatible Repository (with Suite Setup)
 [Z0017.md](Z0017) | (null A)       | FUTURE    | 0E  | 0P  | ENHANCEMENT| Automated Incremental Testing
+[Z0016.md](Z0016) | (null A)       | FUTURE    | 0E  | 0P  | ENHANCEMENT| Add Oracle Cloud Testing
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
-[Z0016.md](Z0016) | (null A)       | FUTURE    | 0E  | 0P  | ENHANCEMENT| Add Oracle Cloud Testing
 [Z0012.md](Z0012) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | ENHANCEMENT| Management Dashboard for GUI
 [Z0011.md](Z0011) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | DOCUMENTATION| Put the Test Runner GUI out Front on Website
 [Z0009.md](Z0009) | (null A)       | FUTURE    | 0E  | 0P  | V2 COMPATIBLE| DBMS_PIPE Testing
@@ -106,7 +105,7 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 [Z0004.md](Z0004) | (null A)       | FUTURE    | 0E  | 0P  | V2 COMPATIBLE| utPLSQL Compatible V2 APIs
 [Z0003.md](Z0003) | (null A)       | FUTURE    | 0E  | 0P  | ENHANCEMENT| Code Coverage for Views with in-line PL/SQL function in SQL query
 
-**Total BACKLOG Issues:** 20
+**Total BACKLOG Issues:** 19
 
 
 **Grand Total Issues:** 48
