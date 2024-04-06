@@ -1,28 +1,28 @@
 ## Statuses
-* **[OPEN](Z-Issues-Summary#OPEN-issues)** - 9
-* **[CLOSED](Z-Issues-Summary#CLOSED-issues)** - 20
+* **[OPEN](Z-Issues-Summary#OPEN-issues)** - 6
+* **[CLOSED](Z-Issues-Summary#CLOSED-issues)** - 22
 * **[BACKLOG](Z-Issues-Summary#BACKLOG-issues)** - 19
 
-**Total Statuses:** 48
+**Total Statuses:** 47
 
 ## Assignments
 * **DDIETERICH** - 15
-* **(null A)** - 33
+* **(null A)** - 32
 
-**Total Assignments:** 48
+**Total Assignments:** 47
 
 ## Milestones
 * **V1.2 HOOKS AND GUI** - 26
-* **SCOPE AND PLANNING** - 2
+* **SCOPE AND PLANNING** - 1
 * **GUI** - 1
 * **FUTURE** - 13
 * **(null M)** - 6
 
-**Total Milestones:** 48
+**Total Milestones:** 47
 
 ## Labels
 * **V2 COMPATIBLE** - 7
-* **INVALID** - 2
+* **INVALID** - 1
 * **INTERNAL DEV** - 5
 * **ENHANCEMENT** - 17
 * **DUPLICATE, ENHANCEMENT** - 1
@@ -30,41 +30,41 @@
 * **DEFECT** - 2
 * **(null L)** - 6
 
-**Total Labels:** 48
+**Total Labels:** 47
 
 ## OPEN Issues
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
-[Z0048.md](Z0048) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Convert to ODBCapture
 [Z0046.md](Z0046) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Add New Tests from New utPLSQL V3
 [Z0045.md](Z0045) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Complete Unit Testing
-[Z0044.md](Z0044) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Updates from Recent Work, Fix Duration Problem
-[Z0035.md](Z0035) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Multiple Installation Testing
 [Z0034.md](Z0034) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Setup Build Server
 [Z0021.md](Z0021) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Build Summaries and Reports for GitHub
 [Z0020.md](Z0020) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Mark Branches with OK/FAIL
 [Z0010.md](Z0010) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Multi-Platform Testing of wtPLSQL
 
-**Total OPEN Issues:** 9
+**Total OPEN Issues:** 6
 
 ## CLOSED Issues
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
+[Z0048.md](Z0048) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Convert to ODBCapture
+[Z0044.md](Z0044) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Updates from Recent Work, Fix Duration Problem
 [Z0043.md](Z0043) | (null A)       | (null M)  | 0E  | 0P  | (null L)  | wtPLSQL Updates
 [Z0041.md](Z0041) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | ENHANCEMENT| utplsql to wtplsql converter
 [Z0040.md](Z0040) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | ENHANCEMENT| Add-on to Persist Test Results
 [Z0039.md](Z0039) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | ENHANCEMENT| Remove Test Result Persistence from Core
 [Z0038.md](Z0038) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | ENHANCEMENT| Add Dynamic Execution Points for Add-ons
+[Z0035.md](Z0035) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Multiple Installation Testing
 [Z0033.md](Z0033) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | DOCUMENTATION| GUI About Page
 [Z0032.md](Z0032) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | DOCUMENTATION| GUI Run Test Page
-[Z0031.md](Z0031) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | DOCUMENTATION| GUI Test Runner Page
-[Z0030.md](Z0030) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | DOCUMENTATION| GUI DBOUT Profile Page
-[Z0029.md](Z0029) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | DOCUMENTATION| GUI Test Case Page
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
+[Z0031.md](Z0031) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | DOCUMENTATION| GUI Test Runner Page
+[Z0030.md](Z0030) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | DOCUMENTATION| GUI DBOUT Profile Page
+[Z0029.md](Z0029) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | DOCUMENTATION| GUI Test Case Page
 [Z0028.md](Z0028) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | DUPLICATE, ENHANCEMENT| GUI Management Dashboard
 [Z0027.md](Z0027) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | DOCUMENTATION| GUI Dashboard Page
 [Z0022.md](Z0022) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | ENHANCEMENT| JUnit XML Reporting
@@ -72,11 +72,13 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 [Z0018.md](Z0018) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | DEFECT    | leading precision of the interval is too small
 [Z0015.md](Z0015) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | ENHANCEMENT| Test Case Yield instead of Assertion Yield
 [Z0014.md](Z0014) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | ENHANCEMENT| Run all tests as WTP User
+
+Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
+------------------|----------------|-----------|-----|-----|-----------|-------
 [Z0013.md](Z0013) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | DEFECT    | TEST_ALL is Broken
 [Z0002.md](Z0002) | (null A)       | SCOPE AND PLANNING| 0E  | 0P  | INVALID   | Milestone Issue
-[Z0001.md](Z0001) | (null A)       | SCOPE AND PLANNING| 0E  | 0P  | INVALID   | Scratch Issue
 
-**Total CLOSED Issues:** 20
+**Total CLOSED Issues:** 22
 
 ## BACKLOG Issues
 
@@ -108,5 +110,5 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 **Total BACKLOG Issues:** 19
 
 
-**Grand Total Issues:** 48
+**Grand Total Issues:** 47
 
