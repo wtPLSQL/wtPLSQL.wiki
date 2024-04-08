@@ -1,24 +1,24 @@
 ## Statuses
-* **[OPEN](Z-Issues-Summary#OPEN-issues)** - 6
+* **[OPEN](Z-Issues-Summary#OPEN-issues)** - 7
 * **[CLOSED](Z-Issues-Summary#CLOSED-issues)** - 22
 * **[BACKLOG](Z-Issues-Summary#BACKLOG-issues)** - 19
 
-**Total Statuses:** 47
+**Total Statuses:** 48
 
 ## Assignments
-* **DDIETERICH** - 15
+* **DDIETERICH** - 16
 * **(null A)** - 32
 
-**Total Assignments:** 47
+**Total Assignments:** 48
 
 ## Milestones
 * **V1.2 HOOKS AND GUI** - 26
 * **SCOPE AND PLANNING** - 1
 * **GUI** - 1
 * **FUTURE** - 13
-* **(null M)** - 6
+* **(null M)** - 7
 
-**Total Milestones:** 47
+**Total Milestones:** 48
 
 ## Labels
 * **V2 COMPATIBLE** - 7
@@ -28,14 +28,15 @@
 * **DUPLICATE, ENHANCEMENT** - 1
 * **DOCUMENTATION** - 8
 * **DEFECT** - 2
-* **(null L)** - 6
+* **(null L)** - 7
 
-**Total Labels:** 47
+**Total Labels:** 48
 
 ## OPEN Issues
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
+[Z0049.md](Z0049) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Convert Globals to Session Context
 [Z0046.md](Z0046) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Add New Tests from New utPLSQL V3
 [Z0045.md](Z0045) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Complete Unit Testing
 [Z0034.md](Z0034) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Setup Build Server
@@ -43,7 +44,7 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 [Z0020.md](Z0020) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Mark Branches with OK/FAIL
 [Z0010.md](Z0010) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Multi-Platform Testing of wtPLSQL
 
-**Total OPEN Issues:** 6
+**Total OPEN Issues:** 7
 
 ## CLOSED Issues
 
@@ -110,5 +111,5 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 **Total BACKLOG Issues:** 19
 
 
-**Grand Total Issues:** 47
+**Grand Total Issues:** 48
 
