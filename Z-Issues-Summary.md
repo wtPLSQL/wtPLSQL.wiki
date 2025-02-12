@@ -1,24 +1,24 @@
 ## Statuses
-* **[OPEN](Z-Issues-Summary#OPEN-issues)** - 9
+* **[OPEN](Z-Issues-Summary#OPEN-issues)** - 11
 * **[CLOSED](Z-Issues-Summary#CLOSED-issues)** - 22
 * **[BACKLOG](Z-Issues-Summary#BACKLOG-issues)** - 19
 
-**Total Statuses:** 50
+**Total Statuses:** 52
 
 ## Assignments
-* **DDIETERICH** - 18
+* **DDIETERICH** - 20
 * **(null A)** - 32
 
-**Total Assignments:** 50
+**Total Assignments:** 52
 
 ## Milestones
 * **V1.2 HOOKS AND GUI** - 26
 * **SCOPE AND PLANNING** - 1
 * **GUI** - 1
-* **FUTURE** - 13
-* **(null M)** - 9
+* **FUTURE** - 12
+* **(null M)** - 12
 
-**Total Milestones:** 50
+**Total Milestones:** 52
 
 ## Labels
 * **V2 COMPATIBLE** - 7
@@ -28,25 +28,30 @@
 * **DUPLICATE, ENHANCEMENT** - 1
 * **DOCUMENTATION** - 8
 * **DEFECT** - 2
-* **(null L)** - 9
+* **(null L)** - 11
 
-**Total Labels:** 50
+**Total Labels:** 52
 
 ## OPEN Issues
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
+[Z0053.md](Z0053) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | HTML Formatted Results
+[Z0052.md](Z0052) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Remove WTPLSQL_ENABLE DB Parameter During Build
 [Z0051.md](Z0051) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Adapt wtPLSQL for OCI
 [Z0050.md](Z0050) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Add APEX Testing
-[Z0049.md](Z0049) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Convert Globals to Session Context
 [Z0046.md](Z0046) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Add New Tests from New utPLSQL V3
 [Z0045.md](Z0045) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Complete Unit Testing
 [Z0034.md](Z0034) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Setup Build Server
 [Z0021.md](Z0021) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Build Summaries and Reports for GitHub
 [Z0020.md](Z0020) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Mark Branches with OK/FAIL
+[Z0016.md](Z0016) | (null A)       | (null M)  | 0E  | 0P  | ENHANCEMENT| Add Oracle Cloud Testing
+
+Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
+------------------|----------------|-----------|-----|-----|-----------|-------
 [Z0010.md](Z0010) | DDIETERICH     | V1.2 HOOKS AND GUI| 0E  | 0P  | INTERNAL DEV| Multi-Platform Testing of wtPLSQL
 
-**Total OPEN Issues:** 9
+**Total OPEN Issues:** 11
 
 ## CLOSED Issues
 
@@ -87,6 +92,7 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
+[Z0049.md](Z0049) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Convert Globals to Session Context
 [Z0047.md](Z0047) | (null A)       | FUTURE    | 0E  | 0P  | (null L)  | Video Introduction
 [Z0042.md](Z0042) | (null A)       | GUI       | 0E  | 0P  | ENHANCEMENT| GUI Based Add-on Manager
 [Z0037.md](Z0037) | (null A)       | (null M)  | 0E  | 0P  | ENHANCEMENT| Oracle Database JVM
@@ -96,7 +102,6 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 [Z0024.md](Z0024) | (null A)       | FUTURE    | 0E  | 0P  | V2 COMPATIBLE| utPLSQL V2 Compatible DBMS_OUTPUT Reporting
 [Z0023.md](Z0023) | (null A)       | FUTURE    | 0E  | 0P  | V2 COMPATIBLE| utPLSQL V2 Compatible Repository (with Suite Setup)
 [Z0017.md](Z0017) | (null A)       | FUTURE    | 0E  | 0P  | ENHANCEMENT| Automated Incremental Testing
-[Z0016.md](Z0016) | (null A)       | FUTURE    | 0E  | 0P  | ENHANCEMENT| Add Oracle Cloud Testing
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
@@ -113,5 +118,5 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 **Total BACKLOG Issues:** 19
 
 
-**Grand Total Issues:** 50
+**Grand Total Issues:** 52
 
