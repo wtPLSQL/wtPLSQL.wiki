@@ -12,11 +12,9 @@
 **Total Assignments:** 52
 
 ## Milestones
-* **V1.2 HOOKS AND GUI** - 26
+* **V1.2 HOOKS AND GUI** - 22
 * **SCOPE AND PLANNING** - 1
-* **GUI** - 1
-* **FUTURE** - 12
-* **(null M)** - 12
+* **(null M)** - 29
 
 **Total Milestones:** 52
 
@@ -93,27 +91,27 @@ Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
 [Z0049.md](Z0049) | DDIETERICH     | (null M)  | 0E  | 0P  | (null L)  | Convert Globals to Session Context
-[Z0047.md](Z0047) | (null A)       | FUTURE    | 0E  | 0P  | (null L)  | Video Introduction
-[Z0042.md](Z0042) | (null A)       | GUI       | 0E  | 0P  | ENHANCEMENT| GUI Based Add-on Manager
+[Z0047.md](Z0047) | (null A)       | (null M)  | 0E  | 0P  | (null L)  | Video Introduction
+[Z0042.md](Z0042) | (null A)       | (null M)  | 0E  | 0P  | ENHANCEMENT| GUI Based Add-on Manager
 [Z0037.md](Z0037) | (null A)       | (null M)  | 0E  | 0P  | ENHANCEMENT| Oracle Database JVM
-[Z0036.md](Z0036) | (null A)       | FUTURE    | 0E  | 0P  | ENHANCEMENT| Oracle Database Multilingual Engine
-[Z0026.md](Z0026) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | ENHANCEMENT| GUI Install/Uninstall
-[Z0025.md](Z0025) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | DOCUMENTATION| GUI Demo/Training
-[Z0024.md](Z0024) | (null A)       | FUTURE    | 0E  | 0P  | V2 COMPATIBLE| utPLSQL V2 Compatible DBMS_OUTPUT Reporting
-[Z0023.md](Z0023) | (null A)       | FUTURE    | 0E  | 0P  | V2 COMPATIBLE| utPLSQL V2 Compatible Repository (with Suite Setup)
-[Z0017.md](Z0017) | (null A)       | FUTURE    | 0E  | 0P  | ENHANCEMENT| Automated Incremental Testing
+[Z0036.md](Z0036) | (null A)       | (null M)  | 0E  | 0P  | ENHANCEMENT| Oracle Database Multilingual Engine
+[Z0026.md](Z0026) | (null A)       | (null M)  | 0E  | 0P  | ENHANCEMENT| GUI Install/Uninstall
+[Z0025.md](Z0025) | (null A)       | (null M)  | 0E  | 0P  | DOCUMENTATION| GUI Demo/Training
+[Z0024.md](Z0024) | (null A)       | (null M)  | 0E  | 0P  | V2 COMPATIBLE| utPLSQL V2 Compatible DBMS_OUTPUT Reporting
+[Z0023.md](Z0023) | (null A)       | (null M)  | 0E  | 0P  | V2 COMPATIBLE| utPLSQL V2 Compatible Repository (with Suite Setup)
+[Z0017.md](Z0017) | (null A)       | (null M)  | 0E  | 0P  | ENHANCEMENT| Automated Incremental Testing
 
 Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
 ------------------|----------------|-----------|-----|-----|-----------|-------
-[Z0012.md](Z0012) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | ENHANCEMENT| Management Dashboard for GUI
-[Z0011.md](Z0011) | (null A)       | V1.2 HOOKS AND GUI| 0E  | 0P  | DOCUMENTATION| Put the Test Runner GUI out Front on Website
-[Z0009.md](Z0009) | (null A)       | FUTURE    | 0E  | 0P  | V2 COMPATIBLE| DBMS_PIPE Testing
-[Z0008.md](Z0008) | (null A)       | FUTURE    | 0E  | 0P  | V2 COMPATIBLE| utPLSQL V2 Compatible HTML Reporting
-[Z0007.md](Z0007) | (null A)       | FUTURE    | 0E  | 0P  | V2 COMPATIBLE| TestSuite configuration
-[Z0006.md](Z0006) | (null A)       | FUTURE    | 0E  | 0P  | ENHANCEMENT| Compare files
-[Z0005.md](Z0005) | (null A)       | FUTURE    | 0E  | 0P  | V2 COMPATIBLE| recompile/refresh database packages
-[Z0004.md](Z0004) | (null A)       | FUTURE    | 0E  | 0P  | V2 COMPATIBLE| utPLSQL Compatible V2 APIs
-[Z0003.md](Z0003) | (null A)       | FUTURE    | 0E  | 0P  | ENHANCEMENT| Code Coverage for Views with in-line PL/SQL function in SQL query
+[Z0012.md](Z0012) | (null A)       | (null M)  | 0E  | 0P  | ENHANCEMENT| Management Dashboard for GUI
+[Z0011.md](Z0011) | (null A)       | (null M)  | 0E  | 0P  | DOCUMENTATION| Put the Test Runner GUI out Front on Website
+[Z0009.md](Z0009) | (null A)       | (null M)  | 0E  | 0P  | V2 COMPATIBLE| DBMS_PIPE Testing
+[Z0008.md](Z0008) | (null A)       | (null M)  | 0E  | 0P  | V2 COMPATIBLE| utPLSQL V2 Compatible HTML Reporting
+[Z0007.md](Z0007) | (null A)       | (null M)  | 0E  | 0P  | V2 COMPATIBLE| TestSuite configuration
+[Z0006.md](Z0006) | (null A)       | (null M)  | 0E  | 0P  | ENHANCEMENT| Compare files
+[Z0005.md](Z0005) | (null A)       | (null M)  | 0E  | 0P  | V2 COMPATIBLE| recompile/refresh database packages
+[Z0004.md](Z0004) | (null A)       | (null M)  | 0E  | 0P  | V2 COMPATIBLE| utPLSQL Compatible V2 APIs
+[Z0003.md](Z0003) | (null A)       | (null M)  | 0E  | 0P  | ENHANCEMENT| Code Coverage for Views with in-line PL/SQL function in SQL query
 
 **Total BACKLOG Issues:** 19
 
